@@ -1,0 +1,34 @@
+compound	cohort	score	pvalue	n_up	n_down	genes	n_permutations	seed	status	signature_source	FDR_q	external_same_reversal	tier
+Indole-3-lactic acid	GSE180836	0.4516048269991487	0.7771222877712228	3	0	GPX2;NQO1;SOD2	10000	20261201	tested	literature_curated_not_LINCS	0.9513048695130487	False	not_selected
+Indole-3-acetaldehyde	GSE180836			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-carboxaldehyde	GSE180836			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-acetic acid	GSE180836			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indoleacrylic acid	GSE180836			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-propionic acid	GSE180836	0.7008662560713034	0.9283071692830717	1	2	NFKB1;TJP1;TNF	10000	20261201	tested	literature_curated_not_LINCS	0.9513048695130487	False	not_selected
+Indole	GSE180836	0.6405788393170097	0.9513048695130487	3	0	CLDN7;OCLN;TJP1	10000	20261201	tested	literature_curated_not_LINCS	0.9513048695130487	False	not_selected
+Butyrate	GSE180836	0.0	0.7451254874512548	9	3	ANGPTL4;CCL2;DCLK1;FOS;IL22RA1;JUN;LGR5;LYZ;MUC2;OCLN;TJP1;TLR4	10000	20261201	tested	literature_curated_not_LINCS	0.9513048695130487	False	not_selected
+Propionate	GSE180836	0.0	0.7506249375062494	5	2	CCL2;DCLK1;JUN;LGR5;TLR2;TLR8;TLR9	10000	20261201	tested	literature_curated_not_LINCS	0.9513048695130487	False	not_selected
+Vitamin E / alpha-Tocopherol	GSE180836			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Thiamine	GSE180836			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-lactic acid	GSE180857	-0.3546039880424428	0.3688631136886311	3	0	GPX2;NQO1;SOD2	10000	20261201	tested	literature_curated_not_LINCS	0.8798120187981202	False	not_selected
+Indole-3-acetaldehyde	GSE180857			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-carboxaldehyde	GSE180857			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-acetic acid	GSE180857			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indoleacrylic acid	GSE180857			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-propionic acid	GSE180857	0.0	0.7536246375362464	1	3	IL6;NFKB1;TJP1;TNF	10000	20261201	tested	literature_curated_not_LINCS	0.8798120187981202	False	not_selected
+Indole	GSE180857	0.339919844945961	0.6159384061593841	3	0	CLDN7;OCLN;TJP1	10000	20261201	tested	literature_curated_not_LINCS	0.8798120187981202	False	not_selected
+Butyrate	GSE180857	0.2294386159814365	0.7681231876812319	11	4	ANGPTL4;CCL2;CHGA;CXCR2;DCLK1;FOS;IL22RA1;IL6;JUN;LGR5;LYZ;MUC2;OCLN;TJP1;TLR4	10000	20261201	tested	literature_curated_not_LINCS	0.8798120187981202	False	not_selected
+Propionate	GSE180857	0.39660819289773663	0.8798120187981202	5	3	CCL2;DCLK1;IL6;JUN;LGR5;TLR2;TLR8;TLR9	10000	20261201	tested	literature_curated_not_LINCS	0.8798120187981202	False	not_selected
+Vitamin E / alpha-Tocopherol	GSE180857			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Thiamine	GSE180857			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-lactic acid	GSE26051	0.5831254796623178	0.8875112488751125	4	1	CXCL8;CYP1A1;GPX2;NQO1;SOD2	10000	20261201	tested	literature_curated_not_LINCS	0.8875112488751125	False	not_selected
+Indole-3-acetaldehyde	GSE26051			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-carboxaldehyde	GSE26051			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-acetic acid	GSE26051			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indoleacrylic acid	GSE26051	-0.6420280122793554		1	0	CYP1A1	0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Indole-3-propionic acid	GSE26051	0.0	0.7512248775122488	1	4	IL1B;IL6;NFKB1;TJP1;TNF	10000	20261201	tested	literature_curated_not_LINCS	0.8875112488751125	False	not_selected
+Indole	GSE26051	0.4018610897927859	0.7805219478052194	4	0	CLDN7;CYP1A1;OCLN;TJP1	10000	20261201	tested	literature_curated_not_LINCS	0.8875112488751125	False	not_selected
+Butyrate	GSE26051	0.0	0.7477252274772522	15	5	ALPI;ANGPTL4;CCL2;CHGA;CLDN3;CXCR2;DCLK1;FOS;IL1B;IL22RA1;IL6;JUN;LGR5;LYZ;MUC2;OCLN;REG3G;SLC5A8;TJP1;TLR4	10000	20261201	tested	literature_curated_not_LINCS	0.8875112488751125	False	not_selected
+Propionate	GSE26051	0.0	0.7464253574642535	8	3	ALPI;CCL2;CLDN3;DCLK1;IL6;JUN;LGR5;SLC5A8;TLR2;TLR8;TLR9	10000	20261201	tested	literature_curated_not_LINCS	0.8875112488751125	False	not_selected
+Vitamin E / alpha-Tocopherol	GSE26051			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected
+Thiamine	GSE26051			0	0		0	20261201	insufficient_human_expression_signature	literature_curated_not_LINCS		False	not_selected

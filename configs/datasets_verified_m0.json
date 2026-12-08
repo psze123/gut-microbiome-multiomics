@@ -1,0 +1,52 @@
+{
+  "ENA": {
+    "runs": 121,
+    "samples": 121,
+    "groups": {
+      "RCT": 60,
+      "Control": 61
+    }
+  },
+  "GSE180836": {
+    "n": 31,
+    "groups": {
+      "Traumatic": 16,
+      "Degenerative": 15
+    }
+  },
+  "GSE180857": {
+    "n": 31,
+    "groups": {
+      "Degenerative": 17,
+      "Traumatic": 14
+    }
+  },
+  "plasma": {
+    "fulltext_retrieved": true,
+    "named_metabolites_with_FC_P_q": 9,
+    "complete_535_feature_list": false,
+    "note": "Nine named differential plasma metabolites with reported FC, P, and FDR q extracted from published article text (DOI: 10.3389/fmicb.2026.1927912)."
+  },
+  "Gut Microbe-Host Gene": {
+    "rows": 1323,
+    "host_counts": {
+      "mouse": 1080,
+      "human": 243
+    }
+  },
+  "Gut Microbe-Microbial metabolite": {
+    "rows": 2488,
+    "host_counts": {
+      "mouse": 1658,
+      "human": 830
+    }
+  },
+  "Microbial metabolite-Host Gene": {
+    "rows": 1049,
+    "host_counts": {
+      "mouse": 784,
+      "human": 265
+    }
+  },
+  "python": "3.12.2"
+}

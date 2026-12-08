@@ -1,0 +1,7 @@
+dataset	group	n	unit
+PRJNA1512149	RCT	60	unique_ENA_sample
+PRJNA1512149	Control	61	unique_ENA_sample
+GSE180836	Traumatic	16	tissue_sample
+GSE180836	Degenerative	15	tissue_sample
+GSE180857	Degenerative	17	tissue_sample
+GSE180857	Traumatic	14	tissue_sample

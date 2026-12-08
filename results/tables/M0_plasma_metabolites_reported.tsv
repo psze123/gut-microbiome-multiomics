@@ -1,0 +1,10 @@
+metabolite	reported_FC_dRCT_vs_control	reported_pvalue	reported_FDR_q	provenance	source_doi
+indole-3-acetaldehyde	0.76	6.7e-07	0.00014	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+indole-3-carboxaldehyde	0.82	0.00027	0.0059	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+indolelactic acid	0.82	0.00021	0.0051	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+indoleacrylic acid	0.81	0.0004	0.0079	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+3-methylindole	0.82	0.00054	0.0099	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+indole	0.83	0.00088	0.0013	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+indoleacetic acid	0.76	0.0032	0.032	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+Vitamin E	0.65	1.3e-07	3.9e-05	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912
+xanthurenic acid	0.79	0.002	0.024	PMC13574957 Results; author-reported, not reanalysed	10.3389/fmicb.2026.1927912

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this analysis pipeline or archived summary datasets, please cite the accompanying manuscript and repository."
+title: "Multiomics integration and community metabolic modeling delineate gut ecological constraints and compartmentalized host targets in degenerative rotator cuff tears"
+type: software
+version: 1.0.0
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/psze123/gut-microbiome-multiomics"
+keywords:
+  - degenerative rotator cuff tear
+  - gut microbiome
+  - community genome-scale metabolic modeling
+  - MICOM
+  - AGORA2
+  - Mendelian randomization
+  - Anaerostipes caccae
+  - indole-3-lactic acid
+authors:
+  - given-names: Shize
+    family-names: Pan
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
+  - given-names: Hejie
+    family-names: Lin
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
+  - given-names: Shun
+    family-names: Lin
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
+  - given-names: Zhengdi
+    family-names: Liu
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
+  - given-names: Xin
+    family-names: Xu
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
+  - given-names: Jieping
+    family-names: Lei
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
+  - given-names: Shengcan
+    family-names: Li
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
+  - given-names: Jianning
+    family-names: Sun
+    email: "jssjn0616@163.com"
+    affiliation: "Nanjing Drum Tower Hospital & Group's Suqian Hospital, Affiliated Hospital of the Medical School, Nanjing University, Suqian, Jiangsu, China"
+  - given-names: Peng
+    family-names: Chen
+    email: "13506989645@163.com"
+    affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"

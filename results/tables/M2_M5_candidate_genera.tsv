@@ -1,0 +1,15 @@
+genus	taxon_effect_CLR	taxon_pvalue	taxon_FDR_q	taxon_tier	predicted_candidate_exports	candidate_export_sum_control	community_depletion_support	community_net_decrease_support	plasma_same_direction_support	candidate_exporting_samples_Control	candidate_exporting_samples_dRCT	status	causal_or_therapeutic_confirmation	representative_species_approx
+Blautia	-0.5764750140618586	0.0270850213751486	0.3074280223882746	Tier 2	indole_m	1.5079266665121302e-05		indole_m	indole_m	1	0	M5_exploratory_candidate	False	Blautia provencensis
+Wansuia	-0.9133070684470618	0.0001887682357137	0.0266163212356374	Tier 1		0.0				0	0	depleted_without_selected_export_support	False	Wansuia hejianensis
+Qiania	-0.6693933793805507	0.0007987949140319	0.0406511682090646	Tier 1		0.0				0	0	depleted_without_selected_export_support	False	
+Solobacterium	-0.8940465571807652	0.0008649184725332	0.0406511682090646	Tier 1		0.0				0	0	depleted_without_selected_export_support	False	Solobacterium moorei
+Rothia	-1.0184206634617232	0.0048801353520942	0.1376198169290569	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	Rothia mucilaginosa
+Actinomyces	-0.7953210375198458	0.0112607585880802	0.2646278268198863	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	Actinomyces marseillensis;Actinomyces graevenitzii;Actinomyces viscosus;Actinomyces oris;Actinomyces naeslundii
+Thomasclavelia	-1.0835744639849176	0.0164318077543289	0.2896106116700474	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	Thomasclavelia spiroformis
+Lancefieldella	-0.5921902016525016	0.020682560324014	0.3074280223882746	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	Lancefieldella parvula
+Schaalia	-0.7015540814354778	0.0239486146858841	0.3074280223882746	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	
+Eisenbergiella	-0.6180019988095955	0.03270510876471	0.3074280223882746	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	Eisenbergiella tayi
+Eggerthella	-0.9451013543080836	0.0360423339732284	0.3176230681390753	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	Eggerthella lenta
+Parahaemophilus	-0.5223695862972058	0.0429346572235922	0.3410335116723463	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	
+Peptostreptococcus	-0.4885085005665552	0.0435361929794484	0.3410335116723463	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	Peptostreptococcus stomatis
+Lawsonibacter	-0.4746717936779869	0.0473963322992865	0.3517306765368105	Tier 2		0.0				0	0	depleted_without_selected_export_support	False	

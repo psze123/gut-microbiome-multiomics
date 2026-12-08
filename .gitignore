@@ -1,0 +1,39 @@
+# Virtual environments and local caches
+.venv/
+.cache/
+.tmp/
+.mamba/
+.tools/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw and intermediate processed datasets (retrieved from public repositories)
+data/raw/*
+!data/raw/clinical_16s_PRJNA1512149/
+data/raw/clinical_16s_PRJNA1512149/*
+!data/raw/clinical_16s_PRJNA1512149/ena_run_manifest.tsv
+data/processed/
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.gz
+*.tar
+*.zip
+*.qza
+*.duckdb
+*.duckdb.wal
+*.h5ad
+*.h5
+*.bam
+*.bai
+*.part
+
+# Runtime logs
+*.log
+*.jsonl
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

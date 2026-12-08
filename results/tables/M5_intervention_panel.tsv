@@ -1,0 +1,8 @@
+intervention	species	candidate_class	evidence_level
+Blautia_wexlerae	['Blautia wexlerae']	M2_cohort_depleted_commensal	depleted_genus_functional_representative
+Anaerostipes_caccae	['Anaerostipes caccae']	M2_cohort_depleted_commensal	species_approx_depleted
+Eisenbergiella_tayi	['Eisenbergiella tayi']	M2_cohort_depleted_commensal	species_approx_depleted
+Clostridium_leptum	['Clostridium leptum']	M2_cohort_depleted_commensal	species_approx_depleted
+Clostridium_scindens	['Clostridium scindens']	M2_cohort_depleted_commensal	species_approx_depleted
+Combination	['Blautia wexlerae', 'Anaerostipes caccae']	M2_cohort_depleted_commensal	rational_two_species_combination
+Faecalibacterium_prausnitzii	['Faecalibacterium prausnitzii']	guild_benchmark_control	functional_benchmark_not_cohort_depletion

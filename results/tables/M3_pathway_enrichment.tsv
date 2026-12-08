@@ -1,0 +1,1233 @@
+gse	direction	pathway	overlap	set_size	signal_size	background_size	odds_ratio	pvalue	genes	evidence	padj
+GSE180836	up	ABC transporters	1	41	375	19971	1.3072192513368983	0.5406637977380466	TAP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	AGE-RAGE signaling pathway in diabetic complications	3	94	375	19971	1.728553704360156	0.25927442786188576	EDN1;PLCB4;SELE	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	up	AMPK signaling pathway	1	109	375	19971	0.48247177658942364	0.8740459781303513	PPP2R2B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Acute myeloid leukemia	0	61	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Adherens junction	0	69	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Adipocytokine signaling pathway	0	63	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Adrenergic signaling in cardiomyocytes	4	124	375	19971	1.7498652291105121	0.20468360214795295	ADCY5;ATP2A3;PLCB4;PPP2R2B	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	up	African trypanosomiasis	2	24	375	19971	4.770655617840604	0.07400987395699063	PLCB4;SELE	exploratory_ORA_nominal_DEGs	0.5223813548642153
+GSE180836	up	Alanine, aspartate and glutamate metabolism	1	30	375	19971	1.8040752351097178	0.43395967895284215	ASPA	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Alcoholism	1	154	375	19971	0.3397819020656391	0.9466314765453495	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Aldosterone synthesis and secretion	2	80	375	19971	1.3417199422561352	0.44482202473848903	ADCY5;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Aldosterone-regulated sodium reabsorption	0	28	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Allograft rejection	0	25	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Alzheimer disease	3	328	375	19971	0.4781885856079404	0.947671346918864	ATP2A3;CHRM3;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Amino sugar and nucleotide sugar metabolism	0	44	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Aminoacyl-tRNA biosynthesis	0	66	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Amoebiasis	2	80	375	19971	1.3417199422561352	0.44482202473848903	LAMC3;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Amphetamine addiction	1	54	375	19971	0.9859247300978711	0.6411980061802424	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Amyotrophic lateral sclerosis	4	334	375	19971	0.6294535653026219	0.8759513565559751	DNAH5;DNAH6;ERBB4;SLC1A2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Antigen processing and presentation	1	56	375	19971	0.9499756927564414	0.6545822901686067	TAP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Apelin signaling pathway	4	124	375	19971	1.7498652291105121	0.20468360214795295	ADCY5;MYLK;PDE3B;PLCB4	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	up	Apoptosis	1	131	375	19971	0.40037021801727685	0.9172059861941505	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Arachidonic acid metabolism	0	39	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Arginine and proline metabolism	0	43	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Arginine biosynthesis	0	20	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Arrhythmogenic right ventricular cardiomyopathy	5	67	375	19971	4.257628596338273	0.008475719461902897	ATP2A3;ITGA2;ITGA3;ITGA6;ITGB4	exploratory_ORA_nominal_DEGs	0.14969675690984316
+GSE180836	up	Ascorbate and aldarate metabolism	1	10	375	19971	5.819073083778966	0.1727106025327225	RGN	exploratory_ORA_nominal_DEGs	0.7684370286600842
+GSE180836	up	Asthma	0	19	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Autoimmune thyroid disease	0	28	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Autophagy	0	132	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Axon guidance	4	170	375	19971	1.2619751242165427	0.3962945073558448	EFNA1;L1CAM;NFATC2;PAK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	B cell receptor signaling pathway	1	74	375	19971	0.7150758186213464	0.7547116028871703	NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Bacterial invasion of epithelial cells	0	72	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Basal cell carcinoma	3	52	375	19971	3.217083607636603	0.07401820500519013	GADD45G;GLI1;PTCH2	exploratory_ORA_nominal_DEGs	0.5223813548642153
+GSE180836	up	Basal transcription factors	0	41	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Base excision repair	0	33	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Bile secretion	1	48	375	19971	1.1121287973603369	0.5978615967952147	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Biosynthesis of unsaturated fatty acids	0	24	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Bladder cancer	0	37	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Breast cancer	3	123	375	19971	1.3088709677419355	0.407518752670876	GADD45G;HEY2;PGR	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Butanoate metabolism	0	20	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	C-type lectin receptor signaling pathway	1	88	375	19971	0.5995758805089434	0.8120887626577309	NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Calcium signaling pathway	8	190	375	19971	2.325238793903644	0.027451343266225964	ATP2A3;BDKRB2;CHRM3;ERBB4;F2R;MYLK;NTRK3;PLCB4	exploratory_ORA_nominal_DEGs	0.30797204940300654
+GSE180836	up	Carbohydrate digestion and absorption	1	32	375	19971	1.6875107814386752	0.4550493404105954	PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cardiac muscle contraction	1	66	375	19971	0.8034142328259976	0.7143933944937344	ATP2A3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cell adhesion molecules	5	123	375	19971	2.2306459001374255	0.08236828994780634	ICAM2;ITGA6;JAM2;L1CAM;SELE	exploratory_ORA_nominal_DEGs	0.5646291671697854
+GSE180836	up	Cell cycle	1	121	375	19971	0.4339572192513369	0.8998044695123565	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cellular senescence	2	143	375	19971	0.7398322970737551	0.7526524229036431	GADD45G;NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Central carbon metabolism in cancer	1	65	375	19971	0.8160093582887701	0.7089096774764365	NTRK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Chagas disease	3	85	375	19971	1.9191581431943352	0.21438733672515053	BDKRB2;PLCB4;PPP2R2B	exploratory_ORA_nominal_DEGs	0.83534511269637
+GSE180836	up	Chemical carcinogenesis	2	170	375	19971	0.6200689391037917	0.8317014327032385	ADCY5;PGR	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Chemokine signaling pathway	3	147	375	19971	1.0893817204301075	0.5234225531859543	ADCY5;CX3CL1;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cholesterol metabolism	0	40	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Choline metabolism in cancer	0	91	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cholinergic synapse	3	93	375	19971	1.7478494623655914	0.25421836019413707	ADCY5;CHRM3;PLCB4	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	up	Chronic myeloid leukemia	1	76	375	19971	0.6959358288770053	0.7638706329798601	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Circadian entrainment	4	82	375	19971	2.6979058677171883	0.06852328802354854	ADCY5;PER3;PLCB4;PRKG1	exploratory_ORA_nominal_DEGs	0.5130890103226683
+GSE180836	up	Circadian rhythm	1	28	375	19971	1.9379084967320261	0.41205610510438323	PER3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Citrate cycle (TCA cycle)	0	28	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cocaine addiction	1	38	375	19971	1.413426795779737	0.5137309778537064	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Collecting duct acid secretion	0	20	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Colorectal cancer	1	83	375	19971	0.6362984218077475	0.7933229360831232	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Complement and coagulation cascades	3	63	375	19971	2.6258064516129034	0.11488105998322994	BDKRB2;CFHR3;F2R	exploratory_ORA_nominal_DEGs	0.6531201002750294
+GSE180836	up	Coronavirus disease	3	190	375	19971	0.8370277729860273	0.6954948272012837	IFIH1;RPS4Y1;TLR3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cortisol synthesis and secretion	2	53	375	19971	2.0548809336066864	0.2624329744724221	ADCY5;PLCB4	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	up	Cushing syndrome	2	131	375	19971	0.8091526903173515	0.7082644507881939	ADCY5;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cysteine and methionine metabolism	0	44	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Cytokine-cytokine receptor interaction	5	168	375	19971	1.6110926877798044	0.20927355297747713	BMP8B;CX3CL1;GDF10;IL15RA;IL34	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	up	Cytosolic DNA-sensing pathway	0	41	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	DNA replication	0	36	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Diabetic cardiomyopathy	2	188	375	19971	0.5595433710974661	0.870952145826714	ATP2A3;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Dilated cardiomyopathy	6	79	375	19971	4.348591157144448	0.0037001971012480626	ADCY5;ATP2A3;ITGA2;ITGA3;ITGA6;ITGB4	exploratory_ORA_nominal_DEGs	0.09087684080665243
+GSE180836	up	Dopaminergic synapse	3	109	375	19971	1.4828058429701765	0.3360991348581238	ADCY5;PLCB4;PPP2R2B	exploratory_ORA_nominal_DEGs	0.9982302658050218
+GSE180836	up	Drug metabolism	0	71	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	ECM-receptor interaction	7	84	375	19971	4.821887351778656	0.001020045134066928	COL2A1;COL9A3;ITGA2;ITGA3;ITGA6;ITGB4;LAMC3	exploratory_ORA_nominal_DEGs	0.03684163013629963
+GSE180836	up	Endocrine and other factor-regulated calcium reabsorption	2	43	375	19971	2.55737919309488	0.19312109134023808	BDKRB2;PLCB4	exploratory_ORA_nominal_DEGs	0.8177679316062496
+GSE180836	up	Endocytosis	1	239	375	19971	0.2174762953309666	0.9895159450658026	ARAP3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Endometrial cancer	1	56	375	19971	0.9499756927564414	0.6545822901686067	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Epithelial cell signaling in Helicobacter pylori infection	1	62	375	19971	0.8562724642763215	0.6918204523601561	JAM2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Epstein-Barr virus infection	2	172	375	19971	0.6127109288755717	0.8365423213275287	GADD45G;TAP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	ErbB signaling pathway	2	78	375	19971	1.3771694652180049	0.4320532617393283	ERBB4;PAK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Estrogen signaling pathway	3	102	375	19971	1.58822091886608	0.30010624088532845	ADCY5;PGR;PLCB4	exploratory_ORA_nominal_DEGs	0.9406818699528472
+GSE180836	up	Ether lipid metabolism	0	38	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fanconi anemia pathway	0	54	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fat digestion and absorption	0	25	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fatty acid biosynthesis	0	16	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fatty acid degradation	0	40	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fatty acid elongation	0	24	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fc epsilon RI signaling pathway	0	59	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fc gamma R-mediated phagocytosis	1	92	375	19971	0.5731033672210143	0.8258700119020109	SCIN	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Ferroptosis	0	38	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fluid shear stress and atherosclerosis	2	124	375	19971	0.855887135762317	0.6794237678432467	EDN1;SELE	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Focal adhesion	9	189	375	19971	2.6524590163934425	0.009624285581786428	COL2A1;COL9A3;ITGA2;ITGA3;ITGA6;ITGB4;LAMC3;MYLK;PAK3	exploratory_ORA_nominal_DEGs	0.1555081933478123
+GSE180836	up	Folate biosynthesis	0	19	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	FoxO signaling pathway	1	121	375	19971	0.4339572192513369	0.8998044695123565	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Fructose and mannose metabolism	0	30	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	GABAergic synapse	1	66	375	19971	0.8034142328259976	0.7143933944937344	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Galactose metabolism	0	25	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Gap junction	3	76	375	19971	2.156760936809545	0.17146090464560837	ADCY5;PLCB4;PRKG1	exploratory_ORA_nominal_DEGs	0.7684370286600842
+GSE180836	up	Gastric acid secretion	4	56	375	19971	4.052249637155297	0.02088840001986021	ADCY5;CHRM3;MYLK;PLCB4	exploratory_ORA_nominal_DEGs	0.27174640843133097
+GSE180836	up	Gastric cancer	1	120	375	19971	0.43762638745337706	0.8978752579733922	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glioma	1	70	375	19971	0.7566844919786097	0.7353170422436041	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glucagon signaling pathway	2	90	375	19971	1.1886424567389715	0.5061441348463477	PDE3B;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glutamatergic synapse	4	94	375	19971	2.3367475292003594	0.10085097427241868	ADCY5;GRIK3;PLCB4;SLC1A2	exploratory_ORA_nominal_DEGs	0.6130940416164858
+GSE180836	up	Glutathione metabolism	0	47	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycerolipid metabolism	0	49	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycerophospholipid metabolism	1	84	375	19971	0.628599961342697	0.7972199543337682	PLA1A	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycine, serine and threonine metabolism	1	35	375	19971	1.5383768480654294	0.4852234293954861	CHDH	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycolysis / Gluconeogenesis	0	55	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycosaminoglycan biosynthesis	0	48	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycosaminoglycan degradation	0	17	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycosphingolipid biosynthesis	1	37	375	19971	1.4527629233511588	0.504407858915884	FUT1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	26	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Glyoxylate and dicarboxylate metabolism	0	27	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	GnRH secretion	2	55	375	19971	1.977135919874551	0.27639706352572146	KCNN3;PLCB4	exploratory_ORA_nominal_DEGs	0.8936197637908598
+GSE180836	up	GnRH signaling pathway	2	82	375	19971	1.3080428954423593	0.4574296442626732	ADCY5;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Graft-versus-host disease	0	23	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Growth hormone synthesis, secretion and action	3	101	375	19971	1.6045095457537855	0.29497511416561384	ADCY5;PLCB4;SOCS2	exploratory_ORA_nominal_DEGs	0.9335810314313758
+GSE180836	up	HIF-1 signaling pathway	1	99	375	19971	0.5319764269344102	0.8476056628237294	EDN1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Hedgehog signaling pathway	2	51	375	19971	2.138972479072058	0.24847299841598894	GLI1;PTCH2	exploratory_ORA_nominal_DEGs	0.8792786091902898
+GSE180836	up	Hematopoietic cell lineage	4	69	375	19971	3.2396433754924323	0.04076850195518589	ITGA2;ITGA3;ITGA6;KITLG	exploratory_ORA_nominal_DEGs	0.38510554154590976
+GSE180836	up	Hepatitis B	3	141	375	19971	1.1370967741935485	0.49553279278504003	IFIH1;NFATC2;TLR3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Hepatitis C	3	127	375	19971	1.2663891779396461	0.4275519719654627	PPP2R2B;RSAD2;TLR3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Hepatocellular carcinoma	1	148	375	19971	0.3537596856924588	0.9401508294305687	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Herpes simplex virus 1 infection	3	455	375	19971	0.3415643733942335	0.9919695819761288	IFIH1;TAP1;TLR3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Hippo signaling pathway	2	143	375	19971	0.7398322970737551	0.7526524229036431	BMP8B;PPP2R2B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Histidine metabolism	1	16	375	19971	3.490374331550802	0.2617015751093596	ASPA	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	up	Homologous recombination	0	41	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Human T-cell leukemia virus 1 infection	3	197	375	19971	0.8065347522447622	0.7185600247416435	ADCY5;IL15RA;NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Human cytomegalovirus infection	5	186	375	19971	1.449529640137375	0.27176368963141917	ADCY5;CX3CL1;NFATC2;PLCB4;TAP1	exploratory_ORA_nominal_DEGs	0.8912001549202079
+GSE180836	up	Human immunodeficiency virus 1 infection	3	177	375	19971	0.9001668520578421	0.6489464826267377	NFATC2;PAK3;TAP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Human papillomavirus infection	10	284	375	19971	1.932006799320068	0.042757881606710096	COL2A1;COL9A3;HEY2;ITGA2;ITGA3;ITGA6;ITGB4;LAMC3;PPP2R2B;TLR3	exploratory_ORA_nominal_DEGs	0.3939576033394123
+GSE180836	up	Huntington disease	4	282	375	19971	0.7492097965832186	0.7787036349766829	DNAH5;DNAH6;PLCB4;SLC1A2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Hypertrophic cardiomyopathy	6	75	375	19971	4.6016260162601625	0.0028529739191703284	ATP2A3;EDN1;ITGA2;ITGA3;ITGA6;ITGB4	exploratory_ORA_nominal_DEGs	0.08341552316050388
+GSE180836	up	IL-17 signaling pathway	0	66	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Inflammatory bowel disease	0	44	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Inflammatory mediator regulation of TRP channels	4	82	375	19971	2.6979058677171883	0.06852328802354854	ADCY5;BDKRB2;PLCB4;TRPV3	exploratory_ORA_nominal_DEGs	0.5130890103226683
+GSE180836	up	Influenza A	5	134	375	19971	2.0392834695160276	0.10840329556532213	IFIH1;RSAD2;TLR3;TPSAB1;TPSB2	exploratory_ORA_nominal_DEGs	0.6467504114024418
+GSE180836	up	Inositol phosphate metabolism	1	71	375	19971	0.7458365164247517	0.740304535794614	PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Insulin resistance	0	98	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Insulin secretion	5	65	375	19971	4.4	0.007471792653782329	ADCY5;CHRM3;KCNMB1;KCNN3;PLCB4	exploratory_ORA_nominal_DEGs	0.14336502154444844
+GSE180836	up	Insulin signaling pathway	2	123	375	19971	0.8630048966388231	0.6751193155126303	PDE3B;SOCS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Intestinal immune network for IgA production	1	31	375	19971	1.7438502673796792	0.4446043367128681	IL15RA	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	JAK-STAT signaling pathway	2	114	375	19971	0.9327843738031406	0.6342513129482854	IL15RA;SOCS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Kaposi sarcoma-associated herpesvirus infection	2	162	375	19971	0.6513404825737266	0.8110242087136699	NFATC2;TLR3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Legionellosis	0	49	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Leishmaniasis	0	65	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Leukocyte transendothelial migration	1	98	375	19971	0.5374882849109653	0.8446747018820377	JAM2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Linoleic acid metabolism	0	13	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Lipid and atherosclerosis	3	177	375	19971	0.9001668520578421	0.6489464826267377	NFATC2;PLCB4;SELE	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Long-term depression	3	52	375	19971	3.217083607636603	0.07401820500519013	GNAZ;PLCB4;PRKG1	exploratory_ORA_nominal_DEGs	0.5223813548642153
+GSE180836	up	Long-term potentiation	1	58	375	19971	0.9165493948775683	0.6674685859287581	PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Longevity regulating pathway	1	95	375	19971	0.5547275002844465	0.835540193942158	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Lysine degradation	0	59	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Lysosome	0	118	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	MAPK signaling pathway	6	259	375	19971	1.2431633407243163	0.3596526016695886	EFNA1;ERBB4;GADD45G;KITLG;MAPK8IP2;RASGRF2	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	up	Malaria	1	40	375	19971	1.3408062525709585	0.5318557042706591	SELE	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Mannose type O-glycan biosynthesis	0	20	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Measles	1	112	375	19971	0.46935973406561643	0.881046616386686	IFIH1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Melanogenesis	4	82	375	19971	2.6979058677171883	0.06852328802354854	ADCY5;EDN1;KITLG;PLCB4	exploratory_ORA_nominal_DEGs	0.5130890103226683
+GSE180836	up	Melanoma	1	60	375	19971	0.8853892866853984	0.6798753743790584	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Metabolism of xenobiotics by cytochrome P450	0	40	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	MicroRNAs in cancer	3	166	375	19971	0.9614585394814962	0.6057840054263011	EFNA1;MIR145;MMP16	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Mineral absorption	0	45	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Mismatch repair	0	23	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Mitophagy	0	67	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Morphine addiction	2	71	375	19971	1.517426273458445	0.3861924936729091	ADCY5;PDE3B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Mucin type O-glycan biosynthesis	0	30	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	N-Glycan biosynthesis	0	49	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	NF-kappa B signaling pathway	1	88	375	19971	0.5995758805089434	0.8120887626577309	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	NOD-like receptor signaling pathway	3	142	375	19971	1.128858203759573	0.5002380574853286	GBP3;GBP4;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Natural killer cell mediated cytotoxicity	3	86	375	19971	1.8959385930820054	0.21929488274699227	ICAM2;NFATC2;RAET1E	exploratory_ORA_nominal_DEGs	0.84683684280914
+GSE180836	up	Necroptosis	1	129	375	19971	0.4066677807486631	0.913985396457149	TLR3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Neuroactive ligand-receptor interaction	9	166	375	19971	3.0446381956771433	0.004224418600528579	ADRA2B;BDKRB2;CHRM3;EDN1;F2R;GRIK3;HTR1F;NMUR1;NPY1R	exploratory_ORA_nominal_DEGs	0.09263546502587669
+GSE180836	up	Neurotrophin signaling pathway	1	114	375	19971	0.4610051582982348	0.885496735336099	NTRK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Neutrophil extracellular trap formation	1	162	375	19971	0.3227654698242933	0.9541966140344226	PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Nicotinate and nicotinamide metabolism	1	32	375	19971	1.6875107814386752	0.4550493404105954	NMNAT2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Nicotine addiction	0	22	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Nitrogen metabolism	0	14	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Non-alcoholic fatty liver disease	0	142	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Non-homologous end-joining	0	12	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Non-small cell lung cancer	1	71	375	19971	0.7458365164247517	0.740304535794614	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Notch signaling pathway	2	53	375	19971	2.0548809336066864	0.2624329744724221	HEY2;TLE2	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	up	Nucleotide excision repair	0	46	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Olfactory transduction	1	44	375	19971	1.2158313642581768	0.5661086557698835	PRKG1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	One carbon pool by folate	0	20	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Oocyte meiosis	2	116	375	19971	0.9163256667137012	0.643667397055059	ADCY5;PGR	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Osteoclast differentiation	1	117	375	19971	0.44901346118384655	0.8918625022988225	NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Other glycan degradation	0	15	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Other types of O-glycan biosynthesis	0	44	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Ovarian steroidogenesis	1	36	375	19971	1.4943468296409472	0.4949064758429527	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Oxidative phosphorylation	0	121	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Oxytocin signaling pathway	4	134	375	19971	1.6144308521667012	0.2445189116945257	ADCY5;MYLK;NFATC2;PLCB4	exploratory_ORA_nominal_DEGs	0.8792786091902898
+GSE180836	up	PD-L1 expression and PD-1 checkpoint pathway in cancer	1	83	375	19971	0.6362984218077475	0.7933229360831232	NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	PI3K-Akt signaling pathway	12	290	375	19971	2.297163921755158	0.009020814341472633	COL2A1;COL9A3;EFNA1;ERBB4;F2R;ITGA2;ITGA3;ITGA6;ITGB4;KITLG;LAMC3;PPP2R2B	exploratory_ORA_nominal_DEGs	0.14969675690984316
+GSE180836	up	PPAR signaling pathway	0	58	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pancreatic cancer	1	76	375	19971	0.6959358288770053	0.7638706329798601	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pancreatic secretion	5	64	375	19971	4.474805313788365	0.0070022973921300595	ADCY5;ATP2A3;CHRM3;CPA3;PLCB4	exploratory_ORA_nominal_DEGs	0.13869066447638245
+GSE180836	up	Pantothenate and CoA biosynthesis	0	18	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Parathyroid hormone synthesis, secretion and action	3	92	375	19971	1.767578832910475	0.24917667426565215	ADCY5;MMP16;PLCB4	exploratory_ORA_nominal_DEGs	0.8792786091902898
+GSE180836	up	Parkinson disease	1	226	375	19971	0.23019607843137255	0.9865469659373017	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pathogenic Escherichia coli infection	3	173	375	19971	0.9215370018975332	0.6336488124217271	F2R;MYH11;PAK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pathways in cancer	15	452	375	19971	1.8267543859649122	0.024451201239171987	ADCY5;BDKRB2;EDN1;F2R;GADD45G;GLI1;HEY2;IL15RA;ITGA2;ITGA3;ITGA6;KITLG;LAMC3;PLCB4;PTCH2	exploratory_ORA_nominal_DEGs	0.2943732855068941
+GSE180836	up	Pathways of neurodegeneration	5	421	375	19971	0.6230509355509356	0.8994779494275967	ATP2A3;CHRM3;DNAH5;DNAH6;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pentose and glucuronate interconversions	0	12	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pentose phosphate pathway	1	25	375	19971	2.18048128342246	0.37760580971390323	RGN	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Peroxisome	0	74	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pertussis	0	62	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Phagosome	3	133	375	19971	1.2075682382133994	0.4571353924818049	ITGA2;SFTPD;TAP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Phosphatidylinositol signaling system	1	90	375	19971	0.5860421798954515	0.8191102322407894	PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Phospholipase D signaling pathway	4	131	375	19971	1.6528216991743956	0.23237798424161402	ADCY5;F2R;KITLG;PLCB4	exploratory_ORA_nominal_DEGs	0.8623848144337534
+GSE180836	up	Phototransduction	0	15	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Platelet activation	6	112	375	19971	2.989722350053689	0.019110376626450074	ADCY5;F2R;ITGA2;MYLK;PLCB4;PRKG1	exploratory_ORA_nominal_DEGs	0.27174640843133097
+GSE180836	up	Porphyrin and chlorophyll metabolism	0	23	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Primary bile acid biosynthesis	1	14	375	19971	4.027766351295763	0.23315289771336004	CYP39A1	exploratory_ORA_nominal_DEGs	0.8623848144337534
+GSE180836	up	Primary immunodeficiency	1	23	375	19971	2.3789499270782692	0.35352776977195405	TAP1	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	up	Prion disease	0	249	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Progesterone-mediated oocyte maturation	3	92	375	19971	1.767578832910475	0.24917667426565215	ADCY5;PDE3B;PGR	exploratory_ORA_nominal_DEGs	0.8792786091902898
+GSE180836	up	Prolactin signaling pathway	1	62	375	19971	0.8562724642763215	0.6918204523601561	SOCS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Propanoate metabolism	0	33	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Prostate cancer	1	92	375	19971	0.5731033672210143	0.8258700119020109	ERG	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Proteasome	0	43	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Protein digestion and absorption	4	78	375	19971	2.844321410359146	0.059152235339071386	COL11A2;COL2A1;COL9A3;CPA3	exploratory_ORA_nominal_DEGs	0.48408325364657423
+GSE180836	up	Protein export	0	23	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Protein processing in endoplasmic reticulum	0	164	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Proteoglycans in cancer	2	185	375	19971	0.5688041137432427	0.8650535583930103	ERBB4;ITGA2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Proximal tubule bicarbonate reclamation	0	19	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Purine metabolism	2	115	375	19971	0.924482194120857	0.6389834370341517	ADCY5;PDE3B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pyrimidine metabolism	1	52	375	19971	1.024693299779805	0.6272965427462941	CMPK2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Pyruvate metabolism	0	42	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	RIG-I-like receptor signaling pathway	1	49	375	19971	1.088903743315508	0.6054308334162957	IFIH1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	RNA degradation	0	73	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	RNA polymerase	0	31	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	RNA transport	0	162	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Rap1 signaling pathway	7	185	375	19971	2.075079384465071	0.0605939964850449	ADCY5;ARAP3;EFNA1;F2R;KITLG;PLCB4;RAPGEF5	exploratory_ORA_nominal_DEGs	0.48408325364657423
+GSE180836	up	Ras signaling pathway	6	193	375	19971	1.6876657536628843	0.1564341232874278	EFNA1;KITLG;PAK3;PLA1A;RAPGEF5;RASGRF2	exploratory_ORA_nominal_DEGs	0.7502293342502064
+GSE180836	up	Regulation of actin cytoskeleton	11	189	375	19971	3.2966724286949005	0.0009235908666540716	BDKRB2;CHRM3;F2R;ITGA2;ITGA3;ITGA6;ITGB4;MYH11;MYLK;PAK3;SCIN	exploratory_ORA_nominal_DEGs	0.035442799507849995
+GSE180836	up	Regulation of lipolysis in adipocytes	4	48	375	19971	4.790982602303357	0.012428999580040052	ADCY5;NPY1R;PDE3B;PRKG1	exploratory_ORA_nominal_DEGs	0.19078514355361478
+GSE180836	up	Relaxin signaling pathway	3	113	375	19971	1.428592375366569	0.35664326945178704	ADCY5;EDN1;PLCB4	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	up	Renal cell carcinoma	1	66	375	19971	0.8034142328259976	0.7143933944937344	PAK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Renin secretion	4	56	375	19971	4.052249637155297	0.02088840001986021	ADCY5;EDN1;PDE3B;PLCB4	exploratory_ORA_nominal_DEGs	0.27174640843133097
+GSE180836	up	Renin-angiotensin system	1	14	375	19971	4.027766351295763	0.23315289771336004	CPA3	exploratory_ORA_nominal_DEGs	0.8623848144337534
+GSE180836	up	Retinol metabolism	0	31	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Retrograde endocannabinoid signaling	2	124	375	19971	0.855887135762317	0.6794237678432467	ADCY5;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Rheumatoid arthritis	0	68	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Ribosome	1	135	375	19971	0.388339053396121	0.9232908151397259	RPS4Y1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Ribosome biogenesis in eukaryotes	0	82	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	SNARE interactions in vesicular transport	0	33	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Salivary secretion	4	62	375	19971	3.631936053536574	0.029091822256310067	ADCY5;CHRM3;PLCB4;PRKG1	exploratory_ORA_nominal_DEGs	0.30797204940300654
+GSE180836	up	Salmonella infection	1	234	375	19971	0.222200546234881	0.9884604685027842	PAK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Selenocompound metabolism	0	17	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Serotonergic synapse	3	82	375	19971	1.9923438138015517	0.19981454697723694	ADCY5;HTR1F;PLCB4	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	up	Shigellosis	1	229	375	19971	0.22713200112580917	0.987299043980096	PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Signaling pathways regulating pluripotency of stem cells	3	115	375	19971	1.4029377880184333	0.36688630209685286	LEFTY2;PAX6;TBX3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Small cell lung cancer	5	91	375	19971	3.065681961030798	0.028454629173658378	GADD45G;ITGA2;ITGA3;ITGA6;LAMC3	exploratory_ORA_nominal_DEGs	0.30797204940300654
+GSE180836	up	Sphingolipid metabolism	0	42	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Sphingolipid signaling pathway	3	110	375	19971	1.468872475128128	0.3412403312610027	BDKRB2;PLCB4;PPP2R2B	exploratory_ORA_nominal_DEGs	0.9982302658050218
+GSE180836	up	Spinocerebellar ataxia	2	129	375	19971	0.821979692216757	0.7002522730553914	ATP2A3;PLCB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Spliceosome	0	132	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Staphylococcus aureus infection	0	48	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Starch and sucrose metabolism	1	26	375	19971	2.093155080213904	0.38930729479147713	GYG2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Steroid biosynthesis	0	19	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Steroid hormone biosynthesis	0	29	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Sulfur metabolism	0	10	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Synaptic vesicle cycle	1	62	375	19971	0.8562724642763215	0.6918204523601561	SLC1A2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Systemic lupus erythematosus	0	111	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	T cell receptor signaling pathway	2	88	375	19971	1.2164100006234804	0.49423183343045723	NFATC2;PAK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	TGF-beta signaling pathway	3	83	375	19971	1.9673387096774193	0.20464588245350374	BMP8B;LEFTY2;THSD4	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	up	TNF signaling pathway	3	101	375	19971	1.6045095457537855	0.29497511416561384	CX3CL1;EDN1;SELE	exploratory_ORA_nominal_DEGs	0.9335810314313758
+GSE180836	up	Taste transduction	3	46	375	19971	3.667104276069017	0.055112004687641276	CHRM3;HTR1F;PLCB4	exploratory_ORA_nominal_DEGs	0.4723780297454555
+GSE180836	up	Terpenoid backbone biosynthesis	0	21	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Th1 and Th2 cell differentiation	1	74	375	19971	0.7150758186213464	0.7547116028871703	NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Th17 cell differentiation	1	86	375	19971	0.6137464611513055	0.8047955005369192	NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Thermogenesis	3	216	375	19971	0.7338709677419355	0.7743250242928887	ADCY5;BMP8B;PRKG1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Thiamine metabolism	0	12	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Thyroid cancer	1	36	375	19971	1.4943468296409472	0.4949064758429527	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Thyroid hormone signaling pathway	3	113	375	19971	1.428592375366569	0.35664326945178704	ATP2A3;DIO2;PLCB4	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	up	Thyroid hormone synthesis	2	59	375	19971	1.8380132637223086	0.30426071890472806	ADCY5;PLCB4	exploratory_ORA_nominal_DEGs	0.9483049817639748
+GSE180836	up	Tight junction	3	142	375	19971	1.128858203759573	0.5002380574853286	JAM2;MYH11;PPP2R2B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Toll-like receptor signaling pathway	1	77	375	19971	0.6867435969603152	0.7683214252710165	TLR3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Toxoplasmosis	2	104	375	19971	1.0247595016558901	0.5842608684318744	ITGA6;LAMC3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Transcriptional misregulation in cancer	4	162	375	19971	1.3264185062608755	0.3622599033406146	ERG;GADD45G;LMO2;NR4A3	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	up	Tryptophan metabolism	0	35	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Tuberculosis	0	146	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Type I diabetes mellitus	0	27	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Type II diabetes mellitus	1	38	375	19971	1.413426795779737	0.5137309778537064	SOCS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Tyrosine metabolism	0	24	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Ubiquitin mediated proteolysis	0	135	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	VEGF signaling pathway	1	54	375	19971	0.9859247300978711	0.6411980061802424	NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Valine, leucine and isoleucine degradation	0	45	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Various types of N-glycan biosynthesis	0	36	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Vascular smooth muscle contraction	7	105	375	19971	3.784549689440994	0.0036707958933333133	ADCY5;EDN1;KCNMB1;MYH11;MYLK;PLCB4;PRKG1	exploratory_ORA_nominal_DEGs	0.09087684080665243
+GSE180836	up	Vasopressin-regulated water reabsorption	0	38	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Vibrio cholerae infection	0	45	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Viral carcinogenesis	1	183	375	19971	0.2852147852147852	0.969345004542557	SCIN	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Viral myocarditis	0	52	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	Viral protein interaction with cytokine and cytokine receptor	2	54	375	19971	2.015260878531656	0.2694157631853035	CX3CL1;IL34	exploratory_ORA_nominal_DEGs	0.8912001549202079
+GSE180836	up	Vitamin digestion and absorption	1	16	375	19971	3.490374331550802	0.2617015751093596	CUBN	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	up	Wnt signaling pathway	5	138	375	19971	1.9775452143873196	0.11875779083843518	CXXC4;NFATC2;PLCB4;PRICKLE4;TLE2	exploratory_ORA_nominal_DEGs	0.6670656979299676
+GSE180836	up	Yersinia infection	2	129	375	19971	0.821979692216757	0.7002522730553914	ARHGEF28;NFATC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	alpha-Linolenic acid metabolism	0	15	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	beta-Alanine metabolism	0	23	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	cAMP signaling pathway	9	166	375	19971	3.0446381956771433	0.004224418600528579	ADCY5;ARAP3;ATP2A3;EDN1;F2R;GLI1;HTR1F;NPY1R;PDE3B	exploratory_ORA_nominal_DEGs	0.09263546502587669
+GSE180836	up	cGMP-PKG signaling pathway	10	143	375	19971	4.009269749716758	0.0003780296455538993	ADCY5;ADRA2B;ATP2A3;BDKRB2;KCNMB1;MYLK;NFATC2;PDE3B;PLCB4;PRKG1	exploratory_ORA_nominal_DEGs	0.021100927488190376
+GSE180836	up	mRNA surveillance pathway	1	90	375	19971	0.5860421798954515	0.8191102322407894	PPP2R2B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	mTOR signaling pathway	0	140	375	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	up	p53 signaling pathway	1	70	375	19971	0.7566844919786097	0.7353170422436041	GADD45G	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	ABC transporters	2	41	332	19971	3.045843045843046	0.14837564341067014	ABCA1;ABCC3	exploratory_ORA_nominal_DEGs	0.7377944790154153
+GSE180836	down	AGE-RAGE signaling pathway in diabetic complications	2	94	332	19971	1.28768115942029	0.4648951114822614	MAPK13;PIM1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	AMPK signaling pathway	2	109	332	19971	1.1063154913622204	0.5433968133199946	EIF4EBP1;PFKFB4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Acute myeloid leukemia	2	61	332	19971	2.0112994350282487	0.26945050380433305	EIF4EBP1;PIM1	exploratory_ORA_nominal_DEGs	0.8912001549202079
+GSE180836	down	Adherens junction	0	69	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Adipocytokine signaling pathway	2	63	332	19971	1.945156482861401	0.2817981606665324	SLC2A1;SOCS3	exploratory_ORA_nominal_DEGs	0.9058851866452926
+GSE180836	down	Adrenergic signaling in cardiomyocytes	2	124	332	19971	0.9695479384003974	0.6135498921174232	KCNE1;MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	African trypanosomiasis	1	24	332	19971	2.5766452121371337	0.3313977116077335	IL10	exploratory_ORA_nominal_DEGs	0.992576560620236
+GSE180836	down	Alanine, aspartate and glutamate metabolism	2	30	332	19971	4.244805194805195	0.08840820079878672	ASS1;GLUL	exploratory_ORA_nominal_DEGs	0.5774748435154792
+GSE180836	down	Alcoholism	2	154	332	19971	0.776993620414673	0.7285895059614218	FOSB;H4C1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Aldosterone synthesis and secretion	0	80	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Aldosterone-regulated sodium reabsorption	0	28	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Allograft rejection	1	25	332	19971	2.469159113796576	0.3425259995581137	IL10	exploratory_ORA_nominal_DEGs	0.9982302658050218
+GSE180836	down	Alzheimer disease	4	328	332	19971	0.7270024089129781	0.7975975798365951	FZD1;GRM5;PPIF;PTGS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Amino sugar and nucleotide sugar metabolism	2	44	332	19971	2.827849927849928	0.165893016231424	HK2;HK3	exploratory_ORA_nominal_DEGs	0.7545060145636617
+GSE180836	down	Aminoacyl-tRNA biosynthesis	1	66	332	19971	0.9097838717174065	0.6698581632421339	DARS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Amoebiasis	6	80	332	19971	4.866108439728071	0.002159943150633556	CXCL1;IL10;IL1R1;IL1R2;ITGB2;TLR2	exploratory_ORA_nominal_DEGs	0.06631025472445017
+GSE180836	down	Amphetamine addiction	3	54	332	19971	3.5022349365278025	0.06070750900779514	ARC;FOS;FOSB	exploratory_ORA_nominal_DEGs	0.48408325364657423
+GSE180836	down	Amyotrophic lateral sclerosis	2	334	332	19971	0.3524461482292808	0.9762012127593819	MAPK13;NEFH	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Antigen processing and presentation	2	56	332	19971	2.198092031425365	0.23859259646603728	CTSB;KLRD1	exploratory_ORA_nominal_DEGs	0.8668393741428809
+GSE180836	down	Apelin signaling pathway	1	124	332	19971	0.47935548841893255	0.8757174822780903	SPP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Apoptosis	3	131	332	19971	1.3899363601823709	0.3718555125672906	CTSB;FOS;GADD45B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Arachidonic acid metabolism	2	39	332	19971	3.210810810810811	0.13692320702494457	ALOX15B;PTGS2	exploratory_ORA_nominal_DEGs	0.7247486992527238
+GSE180836	down	Arginine and proline metabolism	1	43	332	19971	1.4096532872967917	0.5140309913302481	SAT1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Arginine biosynthesis	2	20	332	19971	6.606397306397306	0.04298885899632024	ASS1;GLUL	exploratory_ORA_nominal_DEGs	0.3939576033394123
+GSE180836	down	Arrhythmogenic right ventricular cardiomyopathy	1	67	332	19971	0.8959534926302298	0.6753646736567843	DSC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Ascorbate and aldarate metabolism	0	10	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Asthma	1	19	332	19971	3.293219201074186	0.2728756174674252	IL10	exploratory_ORA_nominal_DEGs	0.8912001549202079
+GSE180836	down	Autoimmune thyroid disease	1	28	332	19971	2.194472418037373	0.37481500427685965	IL10	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Autophagy	2	132	332	19971	0.9095104895104895	0.647467175992221	BNIP3;CTSB	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Axon guidance	1	170	332	19971	0.348057705715154	0.942850333557487	CXCR4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	B cell receptor signaling pathway	2	74	332	19971	1.647053872053872	0.34908668864151304	FOS;LILRA6	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	Bacterial invasion of epithelial cells	1	72	332	19971	0.8326454193438577	0.7015536334355836	HCLS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Basal cell carcinoma	3	52	332	19971	3.6455554866323427	0.05539286342291986	CDKN1A;FZD1;GADD45B	exploratory_ORA_nominal_DEGs	0.4723780297454555
+GSE180836	down	Basal transcription factors	0	41	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Base excision repair	0	33	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Bile secretion	3	48	332	19971	3.970415400202634	0.045472444842657174	ABCC3;CA2;SLC2A1	exploratory_ORA_nominal_DEGs	0.410589428432228
+GSE180836	down	Biosynthesis of unsaturated fatty acids	0	24	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Bladder cancer	1	37	332	19971	1.645099026518966	0.46249993061204103	CDKN1A	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Breast cancer	4	123	332	19971	2.000409920065587	0.1490008394102793	CDKN1A;FOS;FZD1;GADD45B	exploratory_ORA_nominal_DEGs	0.7377944790154153
+GSE180836	down	Butanoate metabolism	0	20	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	C-type lectin receptor signaling pathway	3	88	332	19971	2.097693545503308	0.18047218194680079	IL10;MAPK13;PTGS2	exploratory_ORA_nominal_DEGs	0.7910139671429388
+GSE180836	down	Calcium signaling pathway	5	190	332	19971	1.6079014794611124	0.2100685523825375	CACNA1A;CXCR4;GRM5;OXTR;PPIF	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	down	Carbohydrate digestion and absorption	2	32	332	19971	3.9614141414141413	0.09868434034759639	HK2;HK3	exploratory_ORA_nominal_DEGs	0.6059218497342419
+GSE180836	down	Cardiac muscle contraction	0	66	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Cell adhesion molecules	4	123	332	19971	2.000409920065587	0.1490008394102793	CLDN14;ITGB2;NLGN4X;NRCAM	exploratory_ORA_nominal_DEGs	0.7377944790154153
+GSE180836	down	Cell cycle	2	121	332	19971	0.9941431117901706	0.6002043705699843	CDKN1A;GADD45B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Cellular senescence	4	143	332	19971	1.7108264607825934	0.21495851434206265	CDKN1A;EIF4EBP1;GADD45B;MAPK13	exploratory_ORA_nominal_DEGs	0.83534511269637
+GSE180836	down	Central carbon metabolism in cancer	6	65	332	19971	6.107933867110326	0.0007305934923062454	HK2;HK3;LDHA;SLC16A3;SLC1A5;SLC2A1	exploratory_ORA_nominal_DEGs	0.029905626951735646
+GSE180836	down	Chagas disease	4	85	332	19971	2.9445950015055704	0.053297170840636	FOS;IL10;MAPK13;TLR2	exploratory_ORA_nominal_DEGs	0.4723780297454555
+GSE180836	down	Chemical carcinogenesis	5	170	332	19971	1.8046520248355111	0.15404791781258984	ARRB2;CACNA1A;EIF4EBP1;FOS;PTGS2	exploratory_ORA_nominal_DEGs	0.7502293342502064
+GSE180836	down	Chemokine signaling pathway	3	147	332	19971	1.2344858156028369	0.44305268939810877	ARRB2;CXCL1;CXCR4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Cholesterol metabolism	3	40	332	19971	4.830855171280703	0.028594091871006824	ABCA1;ANGPTL4;NPC2	exploratory_ORA_nominal_DEGs	0.30797204940300654
+GSE180836	down	Choline metabolism in cancer	2	91	332	19971	1.331290432414028	0.44826014972896566	EIF4EBP1;FOS	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Cholinergic synapse	2	93	332	19971	1.301898101898102	0.45938275168996223	CACNA1A;FOS	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Chronic myeloid leukemia	2	76	332	19971	1.6023751023751023	0.3611224497103975	CDKN1A;GADD45B	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	Circadian entrainment	1	82	332	19971	0.7294767073216217	0.7477799795973153	FOS	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Circadian rhythm	0	28	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Citrate cycle (TCA cycle)	0	28	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Cocaine addiction	1	38	332	19971	1.6005552380174737	0.47145197350542906	FOSB	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Collecting duct acid secretion	3	20	332	19971	10.524941891650277	0.004207697458205121	ATP6V1B1;ATP6V1B2;CA2	exploratory_ORA_nominal_DEGs	0.09263546502587669
+GSE180836	down	Colorectal cancer	3	83	332	19971	2.2293693009118543	0.1600652162651092	CDKN1A;FOS;GADD45B	exploratory_ORA_nominal_DEGs	0.7502293342502064
+GSE180836	down	Complement and coagulation cascades	4	63	332	19971	4.047126911947085	0.020732280217014155	C5AR1;ITGB2;PLAUR;VSIG4	exploratory_ORA_nominal_DEGs	0.27174640843133097
+GSE180836	down	Coronavirus disease	14	190	332	19971	4.868532018296169	3.7865833130403986e-06	C5AR1;FOS;MAPK13;RPL18;RPL18A;RPL9;RPLP0;RPS18;RPS19;RPS2;RPS28;RPS3;RPSA;TLR2	exploratory_ORA_nominal_DEGs	0.0015117056381280802
+GSE180836	down	Cortisol synthesis and secretion	0	53	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Cushing syndrome	2	131	332	19971	0.9166079398637538	0.6433596651234471	CDKN1A;FZD1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Cysteine and methionine metabolism	2	44	332	19971	2.827849927849928	0.165893016231424	CBS;LDHA	exploratory_ORA_nominal_DEGs	0.7545060145636617
+GSE180836	down	Cytokine-cytokine receptor interaction	13	168	332	19971	5.122701992112448	4.924122599765734e-06	CSF2RA;CXCL1;CXCR4;GDF15;GDF6;IL10;IL10RA;IL11;IL1R1;IL1R2;INHBB;LIF;MSTN	exploratory_ORA_nominal_DEGs	0.0015117056381280802
+GSE180836	down	Cytosolic DNA-sensing pathway	0	41	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	DNA replication	0	36	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Diabetic cardiomyopathy	3	188	332	19971	0.9588762014293929	0.6074536970840816	MAPK13;PPIF;SLC2A1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Dilated cardiomyopathy	0	79	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Dopaminergic synapse	4	109	332	19971	2.2687572590011613	0.10849396152190799	ARRB2;CACNA1A;FOS;MAPK13	exploratory_ORA_nominal_DEGs	0.6467504114024418
+GSE180836	down	Drug metabolism	3	71	332	19971	2.6243965671374934	0.11447038114529912	ADH1B;ADH4;NME1	exploratory_ORA_nominal_DEGs	0.6531201002750294
+GSE180836	down	ECM-receptor interaction	1	84	332	19971	0.7118261565901066	0.7561303461802924	SPP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Endocrine and other factor-regulated calcium reabsorption	0	43	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Endocytosis	2	239	332	19971	0.4961513872906278	0.9096053405747268	ARRB2;CXCR4	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Endometrial cancer	2	56	332	19971	2.198092031425365	0.23859259646603728	CDKN1A;GADD45B	exploratory_ORA_nominal_DEGs	0.8668393741428809
+GSE180836	down	Epithelial cell signaling in Helicobacter pylori infection	4	62	332	19971	4.117115222876366	0.019665948121223333	ATP6V1B1;ATP6V1B2;CXCL1;MAPK13	exploratory_ORA_nominal_DEGs	0.27174640843133097
+GSE180836	down	Epstein-Barr virus infection	5	172	332	19971	1.7828563057371496	0.15934437131735146	CDKN1A;GADD45B;MAPK13;SAP30;TLR2	exploratory_ORA_nominal_DEGs	0.7502293342502064
+GSE180836	down	ErbB signaling pathway	2	78	332	19971	1.5600478468899521	0.37307474118383055	CDKN1A;EIF4EBP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Estrogen signaling pathway	1	102	332	19971	0.5844276270527354	0.8199078265054556	FOS	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Ether lipid metabolism	0	38	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Fanconi anemia pathway	0	54	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Fat digestion and absorption	1	25	332	19971	2.469159113796576	0.3425259995581137	ABCA1	exploratory_ORA_nominal_DEGs	0.9982302658050218
+GSE180836	down	Fatty acid biosynthesis	0	16	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Fatty acid degradation	2	40	332	19971	3.1261562998405106	0.14262473940146767	ADH1B;ADH4	exploratory_ORA_nominal_DEGs	0.7297632499375095
+GSE180836	down	Fatty acid elongation	0	24	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Fc epsilon RI signaling pathway	2	59	332	19971	2.0820839978734718	0.25709835385196855	ALOX5AP;MAPK13	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	down	Fc gamma R-mediated phagocytosis	0	92	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Ferroptosis	6	38	332	19971	11.277032208588958	3.5559575065016795e-05	FTH1;FTL;SAT1;SLC39A14;SLC3A2;STEAP3	exploratory_ORA_nominal_DEGs	0.005458394772480077
+GSE180836	down	Fluid shear stress and atherosclerosis	5	124	332	19971	2.5081592269935498	0.05623041884956393	ASS1;FOS;IL1R1;IL1R2;MAPK13	exploratory_ORA_nominal_DEGs	0.47295174210455143
+GSE180836	down	Focal adhesion	1	189	332	19971	0.3125763321977245	0.9585596315239907	SPP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Folate biosynthesis	0	19	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	FoxO signaling pathway	6	121	332	19971	3.1246732461989866	0.015752321735919762	BNIP3;CDKN1A;FBXO32;GADD45B;IL10;MAPK13	exploratory_ORA_nominal_DEGs	0.23028394156796986
+GSE180836	down	Fructose and mannose metabolism	3	30	332	19971	6.623438027693346	0.01326240642549789	HK2;HK3;PFKFB4	exploratory_ORA_nominal_DEGs	0.19861262305501717
+GSE180836	down	GABAergic synapse	2	66	332	19971	1.8536931818181819	0.30028281190677203	CACNA1A;GLUL	exploratory_ORA_nominal_DEGs	0.9406818699528472
+GSE180836	down	Galactose metabolism	2	25	332	19971	5.168906455862977	0.06431880079861041	HK2;HK3	exploratory_ORA_nominal_DEGs	0.5063044062864973
+GSE180836	down	Gap junction	1	76	332	19971	0.7880765357502517	0.7209795429532597	GRM5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Gastric acid secretion	2	56	332	19971	2.198092031425365	0.23859259646603728	CA2;KCNJ15	exploratory_ORA_nominal_DEGs	0.8668393741428809
+GSE180836	down	Gastric cancer	3	120	332	19971	1.5214714363650534	0.321904470229234	CDKN1A;FZD1;GADD45B	exploratory_ORA_nominal_DEGs	0.9833300732375607
+GSE180836	down	Glioma	2	70	332	19971	1.7442959001782532	0.32479818459903925	CDKN1A;GADD45B	exploratory_ORA_nominal_DEGs	0.9872578482366837
+GSE180836	down	Glucagon signaling pathway	2	90	332	19971	1.346487603305785	0.44265087025662886	LDHA;SLC2A1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Glutamatergic synapse	3	94	332	19971	1.958782858478907	0.20581420124419597	CACNA1A;GLUL;GRM5	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	down	Glutathione metabolism	1	47	332	19971	1.2868120320504401	0.545617890320608	ANPEP	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Glycerolipid metabolism	0	49	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Glycerophospholipid metabolism	1	84	332	19971	0.7118261565901066	0.7561303461802924	CDS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Glycine, serine and threonine metabolism	2	35	332	19971	3.6007346189164373	0.1146782041867947	CBS;SHMT1	exploratory_ORA_nominal_DEGs	0.6531201002750294
+GSE180836	down	Glycolysis / Gluconeogenesis	6	55	332	19971	7.358207086515588	0.00029461194805040984	ADH1B;ADH4;ENO1;HK2;HK3;LDHA	exploratory_ORA_nominal_DEGs	0.018089173610295165
+GSE180836	down	Glycosaminoglycan biosynthesis	1	48	332	19971	1.2593687728996594	0.5531894050974379	HS3ST3B1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Glycosaminoglycan degradation	1	17	332	19971	3.705249244712991	0.24806124446697683	HPSE	exploratory_ORA_nominal_DEGs	0.8792786091902898
+GSE180836	down	Glycosphingolipid biosynthesis	0	37	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	26	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Glyoxylate and dicarboxylate metabolism	2	27	332	19971	4.7549090909090905	0.07365761888647758	GLUL;SHMT1	exploratory_ORA_nominal_DEGs	0.5223813548642153
+GSE180836	down	GnRH secretion	2	55	332	19971	2.2396798170383074	0.23243754250877274	ARRB2;SPP1	exploratory_ORA_nominal_DEGs	0.8623848144337534
+GSE180836	down	GnRH signaling pathway	1	82	332	19971	0.7294767073216217	0.7477799795973153	MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Graft-versus-host disease	1	23	332	19971	2.693902773963197	0.32008164514432436	KLRD1	exploratory_ORA_nominal_DEGs	0.9826506505930759
+GSE180836	down	Growth hormone synthesis, secretion and action	4	101	332	19971	2.456877042997234	0.08794519901930128	FOS;JUNB;MAPK13;SOCS3	exploratory_ORA_nominal_DEGs	0.5774748435154792
+GSE180836	down	HIF-1 signaling pathway	8	99	332	19971	5.304029304029304	0.00024704877997290417	CDKN1A;EGLN3;EIF4EBP1;ENO1;HK2;HK3;LDHA;SLC2A1	exploratory_ORA_nominal_DEGs	0.016854216767040353
+GSE180836	down	Hedgehog signaling pathway	1	51	332	19971	1.1836253776435046	0.5751574926177182	ARRB2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Hematopoietic cell lineage	5	69	332	19971	4.676748853211009	0.0058088587620388245	ANPEP;CSF2RA;IL11;IL1R1;IL1R2	exploratory_ORA_nominal_DEGs	0.11896081898537013
+GSE180836	down	Hepatitis B	4	141	332	19971	1.7359800605305322	0.20801917539692755	CDKN1A;FOS;MAPK13;TLR2	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	down	Hepatitis C	3	127	332	19971	1.4350671634473968	0.35373672985182664	CDKN1A;CLDN14;SOCS3	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	Hepatocellular carcinoma	3	148	332	19971	1.2259092338329316	0.4474074054399018	CDKN1A;FZD1;GADD45B	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Herpes simplex virus 1 infection	4	455	332	19971	0.5188470066518847	0.9466334606314396	CFP;EIF4EBP1;SOCS3;TLR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Hippo signaling pathway	4	143	332	19971	1.7108264607825934	0.21495851434206265	FZD1;GDF6;ITGB2;WWC1	exploratory_ORA_nominal_DEGs	0.83534511269637
+GSE180836	down	Histidine metabolism	0	16	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Homologous recombination	0	41	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Human T-cell leukemia virus 1 infection	6	197	332	19971	1.8740243471557512	0.1113834864302859	CDKN1A;FOS;IL1R1;IL1R2;ITGB2;SLC2A1	exploratory_ORA_nominal_DEGs	0.6513281968399576
+GSE180836	down	Human cytomegalovirus infection	7	186	332	19971	2.341555651052858	0.03629316134692516	CDKN1A;CXCR4;EIF4EBP1;IL10RA;IL1R1;MAPK13;PTGS2	exploratory_ORA_nominal_DEGs	0.35941937204858143
+GSE180836	down	Human immunodeficiency virus 1 infection	4	177	332	19971	1.3721979416325956	0.3396906706842689	CXCR4;FOS;MAPK13;TLR2	exploratory_ORA_nominal_DEGs	0.9982302658050218
+GSE180836	down	Human papillomavirus infection	7	284	332	19971	1.5055151346848097	0.19553896044477062	ATP6V1B1;ATP6V1B2;CDKN1A;EIF4EBP1;FZD1;PTGS2;SPP1	exploratory_ORA_nominal_DEGs	0.8223350802266381
+GSE180836	down	Huntington disease	2	282	332	19971	0.419025974025974	0.9500702797717248	GRM5;PPIF	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Hypertrophic cardiomyopathy	0	75	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	IL-17 signaling pathway	7	66	332	19971	7.147848761408083	0.00011063594567811722	CXCL1;FOS;FOSB;MAPK13;MMP13;PTGS2;S100A9	exploratory_ORA_nominal_DEGs	0.01132174510772733
+GSE180836	down	Inflammatory bowel disease	2	44	332	19971	2.827849927849928	0.165893016231424	IL10;TLR2	exploratory_ORA_nominal_DEGs	0.7545060145636617
+GSE180836	down	Inflammatory mediator regulation of TRP channels	2	82	332	19971	1.4817424242424242	0.3966992026547493	IL1R1;MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Influenza A	1	134	332	19971	0.443086568384708	0.8950143009606263	SOCS3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Inositol phosphate metabolism	1	71	332	19971	0.8445835131635736	0.6964900503560975	IMPA2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Insulin resistance	3	98	332	19971	1.8759238521836505	0.22313445340379398	SLC2A1;SOCS3;TRIB3	exploratory_ORA_nominal_DEGs	0.8509599651548416
+GSE180836	down	Insulin secretion	1	65	332	19971	0.9240464501510574	0.6642585367067495	SLC2A1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Insulin signaling pathway	4	123	332	19971	2.000409920065587	0.1490008394102793	EIF4EBP1;HK2;HK3;SOCS3	exploratory_ORA_nominal_DEGs	0.7377944790154153
+GSE180836	down	Intestinal immune network for IgA production	2	31	332	19971	4.0982236154649945	0.09350490564170978	CXCR4;IL10	exploratory_ORA_nominal_DEGs	0.5980417923334356
+GSE180836	down	JAK-STAT signaling pathway	8	114	332	19971	4.549965059399022	0.0006408588363636968	CDKN1A;CSF2RA;IL10;IL10RA;IL11;LIF;PIM1;SOCS3	exploratory_ORA_nominal_DEGs	0.029905626951735646
+GSE180836	down	Kaposi sarcoma-associated herpesvirus infection	5	162	332	19971	1.897387950680769	0.133633772079052	CDKN1A;CXCL1;FOS;MAPK13;PTGS2	exploratory_ORA_nominal_DEGs	0.7191699919091689
+GSE180836	down	Legionellosis	4	49	332	19971	5.310027100271003	0.008827446102871173	BNIP3;CXCL1;ITGB2;TLR2	exploratory_ORA_nominal_DEGs	0.14969675690984316
+GSE180836	down	Leishmaniasis	6	65	332	19971	6.107933867110326	0.0007305934923062454	FOS;IL10;ITGB2;MAPK13;PTGS2;TLR2	exploratory_ORA_nominal_DEGs	0.029905626951735646
+GSE180836	down	Leukocyte transendothelial migration	4	98	332	19971	2.5356772184743126	0.0807745207860134	CLDN14;CXCR4;ITGB2;MAPK13	exploratory_ORA_nominal_DEGs	0.5635858609387753
+GSE180836	down	Linoleic acid metabolism	0	13	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Lipid and atherosclerosis	7	177	332	19971	2.466660633484163	0.028849380021831416	ABCA1;CXCL1;ERO1A;FOS;MAPK13;OLR1;TLR2	exploratory_ORA_nominal_DEGs	0.30797204940300654
+GSE180836	down	Long-term depression	1	52	332	19971	1.1603577987086073	0.5822382010740894	CACNA1A	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Long-term potentiation	1	58	332	19971	1.0378968569459903	0.6223186581289859	GRM5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Longevity regulating pathway	1	95	332	19971	0.6281738124317028	0.7973664398994037	EIF4EBP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Lysine degradation	0	59	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Lysosome	4	118	332	19971	2.088682071031237	0.13391855055463722	CD68;CTSB;NPC2;SLC11A1	exploratory_ORA_nominal_DEGs	0.7191699919091689
+GSE180836	down	MAPK signaling pathway	7	259	332	19971	1.657008547008547	0.14184361083717678	ARRB2;CACNA1A;FOS;GADD45B;IL1R1;MAPK13;NTF3	exploratory_ORA_nominal_DEGs	0.7297632499375095
+GSE180836	down	Malaria	3	40	332	19971	4.830855171280703	0.028594091871006824	IL10;ITGB2;TLR2	exploratory_ORA_nominal_DEGs	0.30797204940300654
+GSE180836	down	Mannose type O-glycan biosynthesis	0	20	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Measles	2	112	332	19971	1.075977961432507	0.5581101932368241	FOS;TLR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Melanogenesis	1	82	332	19971	0.7294767073216217	0.7477799795973153	FZD1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Melanoma	2	60	332	19971	2.0460815047021943	0.26327413705861685	CDKN1A;GADD45B	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	down	Metabolism of xenobiotics by cytochrome P450	2	40	332	19971	3.1261562998405106	0.14262473940146767	ADH1B;ADH4	exploratory_ORA_nominal_DEGs	0.7297632499375095
+GSE180836	down	MicroRNAs in cancer	3	166	332	19971	1.0895257985716151	0.5231509906822027	CDKN1A;PIM1;PTGS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Mineral absorption	7	45	332	19971	11.109878542510122	8.687907679031322e-06	FTH1;FTL;MT1E;MT1F;MT1G;MT1X;MT2A	exploratory_ORA_nominal_DEGs	0.0017781251049750774
+GSE180836	down	Mismatch repair	0	23	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Mitophagy	2	67	332	19971	1.8250815850815851	0.30642847587522265	BNIP3;BNIP3L	exploratory_ORA_nominal_DEGs	0.9502377989261955
+GSE180836	down	Morphine addiction	2	71	332	19971	1.7189284145805885	0.33089464267016133	ARRB2;CACNA1A	exploratory_ORA_nominal_DEGs	0.992576560620236
+GSE180836	down	Mucin type O-glycan biosynthesis	1	30	332	19971	2.042921137618502	0.3954577212602032	GALNT12	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	N-Glycan biosynthesis	0	49	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	NF-kappa B signaling pathway	4	88	332	19971	2.8389953542392568	0.05910572704289202	CXCL1;GADD45B;IL1R1;PTGS2	exploratory_ORA_nominal_DEGs	0.48408325364657423
+GSE180836	down	NOD-like receptor signaling pathway	3	142	332	19971	1.279219785266012	0.421088151900471	CTSB;CXCL1;MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Natural killer cell mediated cytotoxicity	4	86	332	19971	2.908536585365854	0.055197197775998484	ITGB2;KLRD1;TYROBP;ULBP1	exploratory_ORA_nominal_DEGs	0.4723780297454555
+GSE180836	down	Necroptosis	3	129	332	19971	1.4121435808365899	0.36280603367178205	FTH1;FTL;GLUL	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	Neuroactive ligand-receptor interaction	7	166	332	19971	2.6388001935171745	0.021250015364621712	ADM;ADORA3;ADRA2A;C5AR1;FPR1;GRM5;OXTR	exploratory_ORA_nominal_DEGs	0.27174640843133097
+GSE180836	down	Neurotrophin signaling pathway	2	114	332	19971	1.0566558441558442	0.5677305336996756	MAPK13;NTF3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Neutrophil extracellular trap formation	8	162	332	19971	3.1240981240981243	0.005812417865734697	C5AR1;FPR1;H4C1;ITGB2;MAPK13;PPIF;SIGLEC9;TLR2	exploratory_ORA_nominal_DEGs	0.11896081898537013
+GSE180836	down	Nicotinate and nicotinamide metabolism	2	32	332	19971	3.9614141414141413	0.09868434034759639	NNMT;SIRT4	exploratory_ORA_nominal_DEGs	0.6059218497342419
+GSE180836	down	Nicotine addiction	1	22	332	19971	2.8223277226298373	0.3085746413306893	CACNA1A	exploratory_ORA_nominal_DEGs	0.9520845717439359
+GSE180836	down	Nitrogen metabolism	3	14	332	19971	16.270793036750483	0.0014463898061352922	CA2;CA9;GLUL	exploratory_ORA_nominal_DEGs	0.04817744195677504
+GSE180836	down	Non-alcoholic fatty liver disease	3	142	332	19971	1.279219785266012	0.421088151900471	FOS;MAPK13;SOCS3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Non-homologous end-joining	0	12	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Non-small cell lung cancer	2	71	332	19971	1.7189284145805885	0.33089464267016133	CDKN1A;GADD45B	exploratory_ORA_nominal_DEGs	0.992576560620236
+GSE180836	down	Notch signaling pathway	0	53	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Nucleotide excision repair	0	46	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Olfactory transduction	2	44	332	19971	2.827849927849928	0.165893016231424	ARRB2;GUCY2D	exploratory_ORA_nominal_DEGs	0.7545060145636617
+GSE180836	down	One carbon pool by folate	1	20	332	19971	3.1197328669104785	0.28497492054485174	SHMT1	exploratory_ORA_nominal_DEGs	0.9113260479923906
+GSE180836	down	Oocyte meiosis	1	116	332	19971	0.5129121239984238	0.857764777213126	MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Osteoclast differentiation	9	117	332	19971	5.038957688338494	0.00014898401360802102	FOS;FOSB;IL1R1;JUNB;LILRA6;MAPK13;SOCS3;TREM2;TYROBP	exploratory_ORA_nominal_DEGs	0.011434523044415614
+GSE180836	down	Other glycan degradation	0	15	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Other types of O-glycan biosynthesis	1	44	332	19971	1.3768003934518374	0.5221272233092901	GALNT12	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Ovarian steroidogenesis	1	36	332	19971	1.6921881743634009	0.4533967309468467	PTGS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Oxidative phosphorylation	2	121	332	19971	0.9941431117901706	0.6002043705699843	ATP6V1B1;ATP6V1B2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Oxytocin signaling pathway	4	134	332	19971	1.830112570356473	0.1842804696314207	CDKN1A;FOS;OXTR;PTGS2	exploratory_ORA_nominal_DEGs	0.7912462122635826
+GSE180836	down	PD-L1 expression and PD-1 checkpoint pathway in cancer	3	83	332	19971	2.2293693009118543	0.1600652162651092	FOS;MAPK13;TLR2	exploratory_ORA_nominal_DEGs	0.7502293342502064
+GSE180836	down	PI3K-Akt signaling pathway	5	290	332	19971	1.0383604270615376	0.529881172692288	CDKN1A;EIF4EBP1;NTF3;SPP1;TLR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	PPAR signaling pathway	3	58	332	19971	3.246863774523349	0.0720175798615832	ANGPTL4;OLR1;PLIN2	exploratory_ORA_nominal_DEGs	0.5223813548642153
+GSE180836	down	Pancreatic cancer	2	76	332	19971	1.6023751023751023	0.3611224497103975	CDKN1A;GADD45B	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	Pancreatic secretion	1	64	332	19971	0.9387618088524433	0.6585642242769485	CA2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Pantothenate and CoA biosynthesis	1	18	332	19971	3.4871156921983295	0.26057220301348216	VNN2	exploratory_ORA_nominal_DEGs	0.8833350828086926
+GSE180836	down	Parathyroid hormone synthesis, secretion and action	4	92	332	19971	2.7093957871396896	0.06735254668759451	ARRB2;CDKN1A;FOS;MMP13	exploratory_ORA_nominal_DEGs	0.5130890103226683
+GSE180836	down	Parkinson disease	1	226	332	19971	0.2606780798925814	0.9778587660399988	PPIF	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Pathogenic Escherichia coli infection	7	173	332	19971	2.526617238183503	0.025901095233893674	CLDN14;FOS;HCLS1;IL1R1;MAPK13;MYO1F;RPS3	exploratory_ORA_nominal_DEGs	0.30583216295405224
+GSE180836	down	Pathways in cancer	11	452	332	19971	1.4917809283630379	0.13469796265399742	CDKN1A;CSF2RA;CXCR4;EGLN3;FOS;FZD1;GADD45B;PAX8;PIM1;PTGS2;SLC2A1	exploratory_ORA_nominal_DEGs	0.7191699919091689
+GSE180836	down	Pathways of neurodegeneration	6	421	332	19971	0.8525685564343263	0.7039884514926702	FZD1;GRM5;MAPK13;NEFH;PPIF;PTGS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Pentose and glucuronate interconversions	1	12	332	19971	5.390826695962647	0.1822690622502314	DCXR	exploratory_ORA_nominal_DEGs	0.7910139671429388
+GSE180836	down	Pentose phosphate pathway	0	25	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Peroxisome	0	74	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Pertussis	5	62	332	19971	5.252964214818392	0.003674084375616362	FOS;IL10;IRF8;ITGB2;MAPK13	exploratory_ORA_nominal_DEGs	0.09087684080665243
+GSE180836	down	Phagosome	6	133	332	19971	2.8276894835998263	0.02387992451174922	ATP6V1B1;ATP6V1B2;ITGB2;MARCO;OLR1;TLR2	exploratory_ORA_nominal_DEGs	0.29324547300428044
+GSE180836	down	Phosphatidylinositol signaling system	2	90	332	19971	1.346487603305785	0.44265087025662886	CDS1;IMPA2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Phospholipase D signaling pathway	1	131	332	19971	0.45338136184057637	0.889562129281969	GRM5	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Phototransduction	1	15	332	19971	4.235002157962883	0.22240267550487205	GUCY2D	exploratory_ORA_nominal_DEGs	0.8509599651548416
+GSE180836	down	Platelet activation	2	112	332	19971	1.075977961432507	0.5581101932368241	APBB1IP;MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Porphyrin and chlorophyll metabolism	0	23	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Primary bile acid biosynthesis	0	14	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Primary immunodeficiency	0	23	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Prion disease	2	249	332	19971	0.4758189179241811	0.9211186089447234	MAPK13;PPIF	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Progesterone-mediated oocyte maturation	1	92	332	19971	0.648982437502075	0.786864520572849	MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Prolactin signaling pathway	3	62	332	19971	3.0261192107567876	0.08419362500602667	FOS;MAPK13;SOCS3	exploratory_ORA_nominal_DEGs	0.5646291671697854
+GSE180836	down	Propanoate metabolism	1	33	332	19971	1.8511140483383686	0.42515453243519674	LDHA	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Prostate cancer	2	92	332	19971	1.3164309764309765	0.453837608171432	CDKN1A;IL1R2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Proteasome	0	43	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Protein digestion and absorption	3	78	332	19971	2.3786018237082067	0.14043098652076275	SLC1A5;SLC3A2;SLC7A8	exploratory_ORA_nominal_DEGs	0.7297632499375095
+GSE180836	down	Protein export	0	23	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Protein processing in endoplasmic reticulum	1	164	332	19971	0.36098085370600336	0.9367490985788344	ERO1A	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Proteoglycans in cancer	7	185	332	19971	2.3548314606741574	0.03540929270948893	CDKN1A;FZD1;HCLS1;HPSE;MAPK13;PLAUR;TLR2	exploratory_ORA_nominal_DEGs	0.35641484792829836
+GSE180836	down	Proximal tubule bicarbonate reclamation	1	19	332	19971	3.293219201074186	0.2728756174674252	CA2	exploratory_ORA_nominal_DEGs	0.8912001549202079
+GSE180836	down	Purine metabolism	2	115	332	19971	1.0472512737999464	0.5724838501013518	GUCY2D;NME1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Pyrimidine metabolism	1	52	332	19971	1.1603577987086073	0.5822382010740894	NME1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Pyruvate metabolism	3	42	332	19971	4.582651391162029	0.032434186767542464	ADH1B;ADH4;LDHA	exploratory_ORA_nominal_DEGs	0.3319098445878512
+GSE180836	down	RIG-I-like receptor signaling pathway	1	49	332	19971	1.233068982880161	0.5606351270021537	MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	RNA degradation	2	73	332	19971	1.6703371745625266	0.3430400424834847	BTG1;ENO1	exploratory_ORA_nominal_DEGs	0.9982302658050218
+GSE180836	down	RNA polymerase	0	31	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	RNA transport	2	162	332	19971	0.737840909090909	0.7539165100225123	EIF4A1;EIF4EBP1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Rap1 signaling pathway	4	185	332	19971	1.3110092979382832	0.3698663577439151	APBB1IP;FPR1;ITGB2;MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Ras signaling pathway	1	193	332	19971	0.30600138469284993	0.9612725419486189	NTF3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Regulation of actin cytoskeleton	2	189	332	19971	0.6304326689353428	0.8248749756640025	CXCR4;ITGB2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Regulation of lipolysis in adipocytes	1	48	332	19971	1.2593687728996594	0.5531894050974379	PTGS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Relaxin signaling pathway	4	113	332	19971	2.1850525844707986	0.11950688399396814	ARRB2;FOS;MAPK13;MMP13	exploratory_ORA_nominal_DEGs	0.6670656979299676
+GSE180836	down	Renal cell carcinoma	3	66	332	19971	2.8334057027066146	0.09718156838237114	CDKN1A;EGLN3;SLC2A1	exploratory_ORA_nominal_DEGs	0.6059218497342419
+GSE180836	down	Renin secretion	1	56	332	19971	1.0757484207635266	0.6094037460496352	CTSB	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Renin-angiotensin system	1	14	332	19971	4.561003950732047	0.20924790802806276	ANPEP	exploratory_ORA_nominal_DEGs	0.8321425236314711
+GSE180836	down	Retinol metabolism	2	31	332	19971	4.0982236154649945	0.09350490564170978	ADH1B;ADH4	exploratory_ORA_nominal_DEGs	0.5980417923334356
+GSE180836	down	Retrograde endocannabinoid signaling	4	124	332	19971	1.9836382113821138	0.1520931867623032	CACNA1A;GRM5;MAPK13;PTGS2	exploratory_ORA_nominal_DEGs	0.7470817333764334
+GSE180836	down	Rheumatoid arthritis	7	68	332	19971	6.912786885245902	0.00013387199933875615	ATP6V1B1;ATP6V1B2;CXCL1;FOS;IL11;ITGB2;TLR2	exploratory_ORA_nominal_DEGs	0.011434523044415614
+GSE180836	down	Ribosome	10	135	332	19971	4.848198757763975	8.846146451609053e-05	RPL18;RPL18A;RPL9;RPLP0;RPS18;RPS19;RPS2;RPS28;RPS3;RPSA	exploratory_ORA_nominal_DEGs	0.010863067842575918
+GSE180836	down	Ribosome biogenesis in eukaryotes	0	82	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	SNARE interactions in vesicular transport	0	33	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Salivary secretion	0	62	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Salmonella infection	4	234	332	19971	1.0291092258748675	0.5472969187350377	FOS;MAPK13;RPS3;TLR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Selenocompound metabolism	0	17	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Serotonergic synapse	3	82	332	19971	2.2577045900504022	0.15607272096838756	ALOX15B;CACNA1A;PTGS2	exploratory_ORA_nominal_DEGs	0.7502293342502064
+GSE180836	down	Shigellosis	6	229	332	19971	1.6024649921593441	0.18293808360634742	BNIP3;HCLS1;HK2;HK3;IL1R1;MAPK13	exploratory_ORA_nominal_DEGs	0.7910139671429388
+GSE180836	down	Signaling pathways regulating pluripotency of stem cells	4	115	332	19971	2.145462535706438	0.12518781874578572	FZD1;INHBB;LIF;MAPK13	exploratory_ORA_nominal_DEGs	0.6924803667559678
+GSE180836	down	Small cell lung cancer	3	91	332	19971	2.025870406189555	0.19303793373764572	CDKN1A;GADD45B;PTGS2	exploratory_ORA_nominal_DEGs	0.8177679316062496
+GSE180836	down	Sphingolipid metabolism	1	42	332	19971	1.444108761329305	0.5057980112374606	CERS6	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Sphingolipid signaling pathway	3	110	332	19971	1.6645172286452858	0.2765272884694843	ADORA3;CERS6;MAPK13	exploratory_ORA_nominal_DEGs	0.8936197637908598
+GSE180836	down	Spinocerebellar ataxia	2	129	332	19971	0.9311381531853973	0.6350317783590586	CACNA1A;PPIF	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Spliceosome	0	132	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Staphylococcus aureus infection	4	48	332	19971	5.430986696230598	0.008212145266625918	C5AR1;FPR1;IL10;ITGB2	exploratory_ORA_nominal_DEGs	0.14969675690984316
+GSE180836	down	Starch and sucrose metabolism	3	26	332	19971	7.776926126602352	0.008917266983672713	GBE1;HK2;HK3	exploratory_ORA_nominal_DEGs	0.14969675690984316
+GSE180836	down	Steroid biosynthesis	0	19	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Steroid hormone biosynthesis	0	29	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Sulfur metabolism	0	10	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Synaptic vesicle cycle	3	62	332	19971	3.0261192107567876	0.08419362500602667	ATP6V1B1;ATP6V1B2;CACNA1A	exploratory_ORA_nominal_DEGs	0.5646291671697854
+GSE180836	down	Systemic lupus erythematosus	2	111	332	19971	1.0859049207673062	0.5532433420043	H4C1;IL10	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	T cell receptor signaling pathway	3	88	332	19971	2.097693545503308	0.18047218194680079	FOS;IL10;MAPK13	exploratory_ORA_nominal_DEGs	0.7910139671429388
+GSE180836	down	TGF-beta signaling pathway	2	83	332	19971	1.463374485596708	0.4025420171335062	GDF6;INHBB	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	TNF signaling pathway	7	101	332	19971	4.478396072013093	0.001490832894427892	CXCL1;FOS;JUNB;LIF;MAPK13;PTGS2;SOCS3	exploratory_ORA_nominal_DEGs	0.04817744195677504
+GSE180836	down	Taste transduction	1	46	332	19971	1.315474991607922	0.537918463973772	CACNA1A	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Terpenoid backbone biosynthesis	0	21	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Th1 and Th2 cell differentiation	2	74	332	19971	1.647053872053872	0.34908668864151304	FOS;MAPK13	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	Th17 cell differentiation	3	86	332	19971	2.148460101805398	0.17222430081331896	FOS;IL1R1;MAPK13	exploratory_ORA_nominal_DEGs	0.7684370286600842
+GSE180836	down	Thermogenesis	1	216	332	19971	0.27294316026136445	0.9737683279016008	MAPK13	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Thiamine metabolism	0	12	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Thyroid cancer	3	36	332	19971	5.417518651561204	0.021686602627256052	CDKN1A;GADD45B;PAX8	exploratory_ORA_nominal_DEGs	0.27174640843133097
+GSE180836	down	Thyroid hormone signaling pathway	1	113	332	19971	0.5267317652136383	0.8503850688152852	SLC2A1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Thyroid hormone synthesis	1	59	332	19971	1.0199499947911241	0.6286155599268657	PAX8	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Tight junction	2	142	332	19971	0.8441125541125541	0.6865001378190224	CLDN14;HCLS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Toll-like receptor signaling pathway	4	77	332	19971	3.2686267958569997	0.03941131400541594	FOS;MAPK13;SPP1;TLR2	exploratory_ORA_nominal_DEGs	0.3781022937394592
+GSE180836	down	Toxoplasmosis	5	104	332	19971	3.0179470546443024	0.029852447291306844	IL10;IL10RA;MAPK13;PPIF;TLR2	exploratory_ORA_nominal_DEGs	0.3106678413027526
+GSE180836	down	Transcriptional misregulation in cancer	5	162	332	19971	1.897387950680769	0.133633772079052	BCL11B;CDKN1A;GADD45B;IL1R2;PAX8	exploratory_ORA_nominal_DEGs	0.7191699919091689
+GSE180836	down	Tryptophan metabolism	0	35	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Tuberculosis	5	146	332	19971	2.114429479254777	0.09686959363772361	IL10;IL10RA;ITGB2;MAPK13;TLR2	exploratory_ORA_nominal_DEGs	0.6059218497342419
+GSE180836	down	Type I diabetes mellitus	1	27	332	19971	2.2789914013478967	0.36423161560767336	CPE	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	Type II diabetes mellitus	4	38	332	19971	7.031922525107604	0.003546007803926715	CACNA1A;HK2;HK3;SOCS3	exploratory_ORA_nominal_DEGs	0.09087684080665243
+GSE180836	down	Tyrosine metabolism	4	24	332	19971	11.96280487804878	0.0006127005667097879	ADH1B;ADH4;FAH;MIF	exploratory_ORA_nominal_DEGs	0.029905626951735646
+GSE180836	down	Ubiquitin mediated proteolysis	2	135	332	19971	0.8888585099111415	0.6595652018597713	MID1;SOCS3	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	VEGF signaling pathway	2	54	332	19971	2.282867132867133	0.22629257908490258	MAPK13;PTGS2	exploratory_ORA_nominal_DEGs	0.8576768120872234
+GSE180836	down	Valine, leucine and isoleucine degradation	0	45	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Various types of N-glycan biosynthesis	0	36	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Vascular smooth muscle contraction	1	105	332	19971	0.5674819893097839	0.8287859796234732	ADM	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Vasopressin-regulated water reabsorption	0	38	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Vibrio cholerae infection	3	45	332	19971	4.254667824576639	0.03867162140683231	ATP6V1B1;ATP6V1B2;ERO1A	exploratory_ORA_nominal_DEGs	0.3768948499015085
+GSE180836	down	Viral carcinogenesis	2	183	332	19971	0.6515318935208438	0.8109014615136059	CDKN1A;H4C1	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Viral myocarditis	1	52	332	19971	1.1603577987086073	0.5822382010740894	ITGB2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Viral protein interaction with cytokine and cytokine receptor	4	54	332	19971	4.77780487804878	0.01235409871368372	CXCL1;CXCR4;IL10;IL10RA	exploratory_ORA_nominal_DEGs	0.19078514355361478
+GSE180836	down	Vitamin digestion and absorption	0	16	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Wnt signaling pathway	2	138	332	19971	0.8691176470588236	0.6713289291879762	FZD1;ROR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	Yersinia infection	3	129	332	19971	1.4121435808365899	0.36280603367178205	FOS;IL10;MAPK13	exploratory_ORA_nominal_DEGs	0.9983848749246047
+GSE180836	down	alpha-Linolenic acid metabolism	0	15	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	beta-Alanine metabolism	0	23	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	cAMP signaling pathway	2	166	332	19971	0.7196969696969697	0.7658004662494162	FOS;OXTR	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	cGMP-PKG signaling pathway	3	143	332	19971	1.2700173686495875	0.42550521556243665	ADORA3;ADRA2A;PPIF	exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	mRNA surveillance pathway	0	90	332	19971	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180836	down	mTOR signaling pathway	5	140	332	19971	2.2090837014384417	0.08460241592772029	ATP6V1B1;ATP6V1B2;EIF4EBP1;FZD1;SLC3A2	exploratory_ORA_nominal_DEGs	0.5646291671697854
+GSE180836	down	p53 signaling pathway	3	70	332	19971	2.6637027627818357	0.11092390037580686	CDKN1A;GADD45B;STEAP3	exploratory_ORA_nominal_DEGs	0.6513281968399576
+GSE180857	up	ABC transporters	0	42	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	AGE-RAGE signaling pathway in diabetic complications	1	96	86	20294	2.4907739938080495	0.3354488660622455	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	AMPK signaling pathway	1	111	86	20294	2.14951871657754	0.3766641117549841	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Acute myeloid leukemia	1	62	86	20294	3.8856316297010607	0.2317909566881467	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Adherens junction	0	69	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Adipocytokine signaling pathway	0	63	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Adrenergic signaling in cardiomyocytes	0	128	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	African trypanosomiasis	0	25	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Alanine, aspartate and glutamate metabolism	0	32	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Alcoholism	0	153	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Aldosterone synthesis and secretion	0	82	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Aldosterone-regulated sodium reabsorption	0	28	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Allograft rejection	0	27	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Alzheimer disease	0	332	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Amino sugar and nucleotide sugar metabolism	0	44	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Aminoacyl-tRNA biosynthesis	0	66	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Amoebiasis	0	81	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Amphetamine addiction	1	54	86	20294	4.473917869034406	0.20516677797127714	ARC	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	up	Amyotrophic lateral sclerosis	0	333	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Antigen processing and presentation	1	58	86	20294	4.159133126934985	0.21859093331606722	KLRC4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Apelin signaling pathway	1	124	86	20294	1.921090387374462	0.4103332947238489	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Apoptosis	0	132	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Arachidonic acid metabolism	0	37	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Arginine and proline metabolism	0	44	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Arginine biosynthesis	0	20	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Arrhythmogenic right ventricular cardiomyopathy	1	67	86	20294	3.590374331550802	0.2479814295218852	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ascorbate and aldarate metabolism	0	10	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Asthma	0	22	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Autoimmune thyroid disease	0	30	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Autophagy	0	132	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Axon guidance	2	171	86	20294	2.8231896308819384	0.16379066645052948	NTN1;PLXNA2	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	up	B cell receptor signaling pathway	0	75	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Bacterial invasion of epithelial cells	0	72	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Basal cell carcinoma	1	54	86	20294	4.473917869034406	0.20516677797127714	HHIP	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	up	Basal transcription factors	0	41	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Base excision repair	0	33	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Bile secretion	0	49	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Biosynthesis of unsaturated fatty acids	0	24	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Bladder cancer	2	38	86	20294	13.341269841269842	0.0113028587462682	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.18878828932956077
+GSE180857	up	Breast cancer	2	126	86	20294	3.856374807987711	0.09989744512871525	CCND1;HEY2	exploratory_ORA_nominal_DEGs	0.7814762163233674
+GSE180857	up	Butanoate metabolism	0	22	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	C-type lectin receptor signaling pathway	0	90	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Calcium signaling pathway	0	194	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Carbohydrate digestion and absorption	0	31	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cardiac muscle contraction	0	67	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cell adhesion molecules	0	124	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cell cycle	3	121	86	20294	6.153767612824178	0.014779292802482911	CCND1;CDC7;CDKN2A	exploratory_ORA_nominal_DEGs	0.21746673695082
+GSE180857	up	Cellular senescence	2	145	86	20294	3.3408258408258407	0.1259469771555221	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.87255111278374
+GSE180857	up	Central carbon metabolism in cancer	0	65	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Chagas disease	0	89	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Chemical carcinogenesis	2	172	86	20294	2.806442577030812	0.16528571726710914	CCND1;KLF4	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	up	Chemokine signaling pathway	0	152	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cholesterol metabolism	1	41	86	20294	5.931764705882353	0.15994449116849208	LIPC	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	up	Choline metabolism in cancer	0	90	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cholinergic synapse	0	92	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Chronic myeloid leukemia	2	76	86	20294	6.4781209781209785	0.041329206097355416	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.3929453748948561
+GSE180857	up	Circadian entrainment	0	82	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Circadian rhythm	0	30	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Citrate cycle (TCA cycle)	0	28	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cocaine addiction	0	38	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Collecting duct acid secretion	0	20	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Colorectal cancer	1	84	86	20294	2.852586817859674	0.30054701961007696	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Complement and coagulation cascades	0	63	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Coronavirus disease	0	193	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cortisol synthesis and secretion	0	55	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cushing syndrome	2	135	86	20294	3.5938059434300036	0.11203657410224746	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.8526518285238287
+GSE180857	up	Cysteine and methionine metabolism	0	44	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cytokine-cytokine receptor interaction	1	176	86	20294	1.3467563025210083	0.527949463961198	EDA2R	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Cytosolic DNA-sensing pathway	0	44	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	DNA replication	0	36	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Diabetic cardiomyopathy	0	189	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Dilated cardiomyopathy	1	82	86	20294	2.9233115468409587	0.2945564624831592	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Dopaminergic synapse	0	108	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Drug metabolism	0	73	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	ECM-receptor interaction	1	79	86	20294	3.0361990950226243	0.2854754220090074	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Endocrine and other factor-regulated calcium reabsorption	0	43	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Endocytosis	0	240	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Endometrial cancer	1	56	86	20294	4.310802139037433	0.21190710570168006	CCND1	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	up	Epithelial cell signaling in Helicobacter pylori infection	1	63	86	20294	3.8227703984819734	0.23505637670222426	PTPRZ1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Epstein-Barr virus infection	2	176	86	20294	2.7413793103448274	0.17129010622729376	CCND1;RUNX3	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	up	ErbB signaling pathway	0	78	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Estrogen signaling pathway	0	100	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ether lipid metabolism	0	37	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fanconi anemia pathway	0	53	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fat digestion and absorption	0	24	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fatty acid biosynthesis	0	16	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fatty acid degradation	0	41	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fatty acid elongation	0	24	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fc epsilon RI signaling pathway	0	60	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fc gamma R-mediated phagocytosis	0	92	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ferroptosis	0	38	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fluid shear stress and atherosclerosis	1	124	86	20294	1.921090387374462	0.4103332947238489	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Focal adhesion	2	187	86	20294	2.576962676962677	0.1879816482655536	CCND1;ITGB3	exploratory_ORA_nominal_DEGs	0.9929287062231806
+GSE180857	up	Folate biosynthesis	0	19	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	FoxO signaling pathway	1	122	86	20294	1.9530384054448227	0.4052729375564821	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Fructose and mannose metabolism	0	30	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	GABAergic synapse	0	66	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Galactose metabolism	0	23	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Gap junction	0	77	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Gastric acid secretion	0	57	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Gastric cancer	1	123	86	20294	1.936933461909354	0.4078084584453451	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glioma	2	70	86	20294	7.051820728291316	0.0355933615616087	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.37005190743342886
+GSE180857	up	Glucagon signaling pathway	0	90	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glutamatergic synapse	0	94	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glutathione metabolism	0	47	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glycerolipid metabolism	1	48	86	20294	5.046558197747184	0.18460205513632455	LIPC	exploratory_ORA_nominal_DEGs	0.9929287062231806
+GSE180857	up	Glycerophospholipid metabolism	0	80	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glycine, serine and threonine metabolism	0	36	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glycolysis / Gluconeogenesis	0	55	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glycosaminoglycan biosynthesis	0	47	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glycosaminoglycan degradation	0	17	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glycosphingolipid biosynthesis	0	37	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	26	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Glyoxylate and dicarboxylate metabolism	0	27	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	GnRH secretion	0	53	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	GnRH signaling pathway	0	83	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Graft-versus-host disease	0	25	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Growth hormone synthesis, secretion and action	0	103	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	HIF-1 signaling pathway	0	100	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Hedgehog signaling pathway	2	51	86	20294	9.795432458697764	0.01978549422882566	CCND1;HHIP	exploratory_ORA_nominal_DEGs	0.26015820071094165
+GSE180857	up	Hematopoietic cell lineage	1	74	86	20294	3.2449637389202257	0.2700829227810601	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Hepatitis B	0	142	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Hepatitis C	1	130	86	20294	1.8311901504787962	0.4252604146405538	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Hepatocellular carcinoma	2	150	86	20294	3.227155727155727	0.1330510172276165	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.8841454693190001
+GSE180857	up	Herpes simplex virus 1 infection	1	456	86	20294	0.510743374272786	0.8589423242965426	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Hippo signaling pathway	1	146	86	20294	1.6278296146044624	0.4632646340953354	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Histidine metabolism	0	17	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Homologous recombination	0	41	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Human T-cell leukemia virus 1 infection	2	202	86	20294	2.381904761904762	0.21108310546450773	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	up	Human cytomegalovirus infection	3	189	86	20294	3.890788962300816	0.046380307766977026	CCND1;CDKN2A;ITGB3	exploratory_ORA_nominal_DEGs	0.4154062347824899
+GSE180857	up	Human immunodeficiency virus 1 infection	0	178	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Human papillomavirus infection	3	285	86	20294	2.5539605229428353	0.12059335330182859	CCND1;HEY2;ITGB3	exploratory_ORA_nominal_DEGs	0.866589445820117
+GSE180857	up	Huntington disease	0	282	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Hypertrophic cardiomyopathy	1	78	86	20294	3.075783040488923	0.2824228083126722	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	IL-17 signaling pathway	0	70	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Inflammatory bowel disease	0	49	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Inflammatory mediator regulation of TRP channels	0	81	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Influenza A	0	138	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Inositol phosphate metabolism	0	70	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Insulin resistance	0	100	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Insulin secretion	0	63	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Insulin signaling pathway	0	123	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Intestinal immune network for IgA production	0	34	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	JAK-STAT signaling pathway	1	114	86	20294	2.092139510671525	0.3845987237930667	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Kaposi sarcoma-associated herpesvirus infection	1	162	86	20294	1.4648885641213008	0.4987831524405642	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Legionellosis	0	51	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Leishmaniasis	0	67	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Leukocyte transendothelial migration	0	99	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Linoleic acid metabolism	0	12	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Lipid and atherosclerosis	0	181	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Long-term depression	0	52	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Long-term potentiation	0	58	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Longevity regulating pathway	0	96	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Lysine degradation	0	60	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Lysosome	1	119	86	20294	2.002991026919242	0.3976018194939046	ACP5	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	MAPK signaling pathway	0	260	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Malaria	2	43	86	20294	11.711382113821138	0.014321595997423692	KLRC4-KLRK1;KLRK1	exploratory_ORA_nominal_DEGs	0.2165388660079682
+GSE180857	up	Mannose type O-glycan biosynthesis	0	20	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Measles	1	114	86	20294	2.092139510671525	0.3845987237930667	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Melanogenesis	0	84	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Melanoma	2	61	86	20294	8.131154156577885	0.027636868714399063	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.3348938208921298
+GSE180857	up	Metabolism of xenobiotics by cytochrome P450	0	42	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	MicroRNAs in cancer	3	165	86	20294	4.472556894243641	0.03306773190041807	CCND1;CDKN2A;ITGB3	exploratory_ORA_nominal_DEGs	0.37005190743342886
+GSE180857	up	Mineral absorption	0	45	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Mismatch repair	0	23	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Mitophagy	0	67	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Morphine addiction	0	70	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Mucin type O-glycan biosynthesis	1	30	86	20294	8.186206896551724	0.11970008541631887	GALNT16	exploratory_ORA_nominal_DEGs	0.866589445820117
+GSE180857	up	N-Glycan biosynthesis	0	49	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	NF-kappa B signaling pathway	1	92	86	20294	2.600775694893342	0.32401055604964696	EDA2R	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	NOD-like receptor signaling pathway	1	143	86	20294	1.6624689312344656	0.4563332082818465	GBP3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Natural killer cell mediated cytotoxicity	2	88	86	20294	5.570874861572536	0.05374613852404582	KLRC4-KLRK1;KLRK1	exploratory_ORA_nominal_DEGs	0.4678185015191594
+GSE180857	up	Necroptosis	0	130	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Neuroactive ligand-receptor interaction	0	173	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Neurotrophin signaling pathway	0	113	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Neutrophil extracellular trap formation	1	164	86	20294	1.446770119090581	0.5030563143290859	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Nicotinate and nicotinamide metabolism	0	32	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Nicotine addiction	0	23	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Nitrogen metabolism	0	14	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Non-alcoholic fatty liver disease	0	142	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Non-homologous end-joining	0	12	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Non-small cell lung cancer	2	71	86	20294	6.949275362318841	0.03652615914795981	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.37005190743342886
+GSE180857	up	Notch signaling pathway	1	53	86	20294	4.560180995475113	0.20177527923178498	HEY2	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	up	Nucleotide excision repair	0	46	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Olfactory transduction	0	48	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	One carbon pool by folate	0	20	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Oocyte meiosis	0	117	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Osteoclast differentiation	2	119	86	20294	4.088522588522588	0.0907355686576984	ACP5;ITGB3	exploratory_ORA_nominal_DEGs	0.7282413172786703
+GSE180857	up	Other glycan degradation	0	15	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Other types of O-glycan biosynthesis	1	44	86	20294	5.517099863201095	0.17060098254541034	GALNT16	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	up	Ovarian steroidogenesis	0	37	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Oxidative phosphorylation	0	120	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Oxytocin signaling pathway	1	134	86	20294	1.775762936753649	0.4350037032540497	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	PD-L1 expression and PD-1 checkpoint pathway in cancer	0	85	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	PI3K-Akt signaling pathway	2	291	86	20294	1.6410446531553797	0.35009772605139544	CCND1;ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	PPAR signaling pathway	0	61	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pancreatic cancer	2	76	86	20294	6.4781209781209785	0.041329206097355416	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.3929453748948561
+GSE180857	up	Pancreatic secretion	0	66	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pantothenate and CoA biosynthesis	0	18	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Parathyroid hormone synthesis, secretion and action	0	93	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Parkinson disease	0	226	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pathogenic Escherichia coli infection	0	175	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pathways in cancer	4	459	86	20294	2.117716429911552	0.13057331135860303	CCND1;CDKN2A;HEY2;HHIP	exploratory_ORA_nominal_DEGs	0.8771120263001811
+GSE180857	up	Pathways of neurodegeneration	0	424	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pentose and glucuronate interconversions	0	13	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pentose phosphate pathway	0	25	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Peroxisome	0	74	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pertussis	0	63	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Phagosome	1	135	86	20294	1.7624231782265145	0.43741390571040684	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Phenylalanine metabolism	0	11	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Phosphatidylinositol signaling system	0	89	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Phospholipase D signaling pathway	0	133	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Phototransduction	1	14	86	20294	18.27601809954751	0.0577390587459749	RCVRN	exploratory_ORA_nominal_DEGs	0.4955935875696179
+GSE180857	up	Platelet activation	1	112	86	20294	2.130047694753577	0.37932015329435187	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Porphyrin and chlorophyll metabolism	0	24	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Primary bile acid biosynthesis	0	14	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Primary immunodeficiency	0	27	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Prion disease	0	250	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Progesterone-mediated oocyte maturation	0	94	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Prolactin signaling pathway	1	61	86	20294	3.9505882352941177	0.22851175989831088	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Propanoate metabolism	0	33	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Prostate cancer	1	92	86	20294	2.600775694893342	0.32401055604964696	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Proteasome	0	43	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Protein digestion and absorption	0	78	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Protein export	0	23	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Protein processing in endoplasmic reticulum	0	163	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Proteoglycans in cancer	2	187	86	20294	2.576962676962677	0.1879816482655536	CCND1;ITGB3	exploratory_ORA_nominal_DEGs	0.9929287062231806
+GSE180857	up	Proximal tubule bicarbonate reclamation	0	19	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Purine metabolism	0	117	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pyrimidine metabolism	0	53	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Pyruvate metabolism	0	43	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	RIG-I-like receptor signaling pathway	0	50	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	RNA degradation	0	73	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	RNA polymerase	0	31	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	RNA transport	0	162	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Rap1 signaling pathway	1	188	86	20294	1.259578483799937	0.5516094318221182	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ras signaling pathway	0	193	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Regulation of actin cytoskeleton	1	190	86	20294	1.246125116713352	0.555437152248152	ITGB3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Regulation of lipolysis in adipocytes	0	49	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Relaxin signaling pathway	0	115	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Renal cell carcinoma	0	66	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Renin secretion	0	57	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Renin-angiotensin system	0	16	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Retinol metabolism	0	32	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Retrograde endocannabinoid signaling	0	124	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Rheumatoid arthritis	1	72	86	20294	3.336702568351284	0.26383456320369303	ACP5	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ribosome	0	135	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ribosome biogenesis in eukaryotes	0	82	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	SNARE interactions in vesicular transport	0	33	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Salivary secretion	0	65	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Salmonella infection	0	237	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Selenocompound metabolism	0	17	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Serotonergic synapse	0	81	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Shigellosis	0	230	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Signaling pathways regulating pluripotency of stem cells	1	117	86	20294	2.0377281947261663	0.39243349364441	KLF4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Small cell lung cancer	1	90	86	20294	2.6594844679444813	0.31821864824460655	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Sphingolipid metabolism	0	42	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Sphingolipid signaling pathway	0	112	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Spinocerebellar ataxia	0	128	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Spliceosome	0	132	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Staphylococcus aureus infection	0	49	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Starch and sucrose metabolism	0	25	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Steroid biosynthesis	0	18	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Steroid hormone biosynthesis	0	29	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Sulfur metabolism	0	10	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Synaptic vesicle cycle	0	62	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Systemic lupus erythematosus	0	114	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	T cell receptor signaling pathway	0	92	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	TGF-beta signaling pathway	0	83	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	TNF signaling pathway	0	104	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Taste transduction	0	49	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Terpenoid backbone biosynthesis	0	21	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Th1 and Th2 cell differentiation	1	78	86	20294	3.075783040488923	0.2824228083126722	RUNX3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Th17 cell differentiation	0	92	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Thermogenesis	0	216	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Thiamine metabolism	0	12	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Thyroid cancer	1	36	86	20294	6.780840336134454	0.14188215230781956	CCND1	exploratory_ORA_nominal_DEGs	0.9133663554815885
+GSE180857	up	Thyroid hormone signaling pathway	2	113	86	20294	4.3108108108108105	0.08309637549885135	CCND1;ITGB3	exploratory_ORA_nominal_DEGs	0.6757047376090807
+GSE180857	up	Thyroid hormone synthesis	0	61	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Tight junction	1	145	86	20294	1.6392156862745098	0.46096391927363345	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Toll-like receptor signaling pathway	0	80	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Toxoplasmosis	0	104	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Transcriptional misregulation in cancer	0	164	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Tryptophan metabolism	0	35	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Tuberculosis	0	148	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Type I diabetes mellitus	0	29	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Type II diabetes mellitus	0	37	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Tyrosine metabolism	0	26	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ubiquinone and other terpenoid-quinone biosynthesis	0	10	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Ubiquitin mediated proteolysis	0	134	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	VEGF signaling pathway	0	54	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Valine, leucine and isoleucine degradation	0	45	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Various types of N-glycan biosynthesis	0	35	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Vascular smooth muscle contraction	0	106	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Vasopressin-regulated water reabsorption	0	38	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Vibrio cholerae infection	0	45	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Viral carcinogenesis	2	184	86	20294	2.619832548403977	0.1834054405201704	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.9929287062231806
+GSE180857	up	Viral myocarditis	1	55	86	20294	4.390849673202615	0.20854403375657718	CCND1	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	up	Viral protein interaction with cytokine and cytokine receptor	0	61	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Vitamin digestion and absorption	0	18	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Wnt signaling pathway	1	143	86	20294	1.6624689312344656	0.4563332082818465	CCND1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	Yersinia infection	0	132	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	alpha-Linolenic acid metabolism	0	14	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	beta-Alanine metabolism	0	24	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	cAMP signaling pathway	1	169	86	20294	1.403361344537815	0.5135823258485257	HHIP	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	cGMP-PKG signaling pathway	0	143	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	mRNA surveillance pathway	0	91	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	mTOR signaling pathway	0	142	86	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	up	p53 signaling pathway	2	69	86	20294	7.157427149964463	0.03467005471761727	CCND1;CDKN2A	exploratory_ORA_nominal_DEGs	0.37005190743342886
+GSE180857	down	ABC transporters	1	42	641	20294	0.7474085365853659	0.740600865877379	ABCA4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	AGE-RAGE signaling pathway in diabetic complications	3	96	641	20294	0.9889776519364951	0.5881996700431037	COL4A3;COL4A4;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	AMPK signaling pathway	10	111	641	20294	3.0678947451005008	0.002716992649525336	ACACB;FASN;GYS2;LEP;LIPE;PCK1;PFKFB1;PFKFB3;SCD;SLC2A4	exploratory_ORA_nominal_DEGs	0.09861496206217434
+GSE180857	down	Acute myeloid leukemia	1	62	641	20294	0.5018442622950819	0.8637075878715381	CEBPA	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Adherens junction	2	69	641	20294	0.9149557377432088	0.6455346112053735	CTNNA3;SORBS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Adipocytokine signaling pathway	7	63	641	20294	3.8637618296529967	0.0036275783208732475	ACACB;ACSL1;LEP;MAPK10;PCK1;PRKCQ;SLC2A4	exploratory_ORA_nominal_DEGs	0.10190197283180304
+GSE180857	down	Adrenergic signaling in cardiomyocytes	14	128	641	20294	3.826995718962478	5.397292492676137e-05	ACTC1;ADCY5;ATP1A2;ATP1B1;ATP2B3;CACNA1S;CACNG8;CAMK2B;MYH7;MYL2;MYL3;PPP1R1A;SCN5A;SLC8A3	exploratory_ORA_nominal_DEGs	0.0066710535209477066
+GSE180857	down	African trypanosomiasis	4	25	641	20294	5.870374523435748	0.007355957285063812	HBA1;HBA2;HBB;HPR	exploratory_ORA_nominal_DEGs	0.14206192506779486
+GSE180857	down	Alanine, aspartate and glutamate metabolism	5	32	641	20294	5.714535290006988	0.003073328694509941	ADSS1;ALDH5A1;ASS1;GPT;GPT2	exploratory_ORA_nominal_DEGs	0.09861496206217434
+GSE180857	down	Alcoholism	6	153	641	20294	1.2538004178049171	0.3540716502472645	ADCY5;BDNF;MAOB;PKIA;PPP1R1B;SLC29A2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Aldosterone synthesis and secretion	8	82	641	20294	3.3438367277229837	0.004338966809927655	ADCY5;ATP1A2;ATP1B1;ATP2B3;CACNA1I;CACNA1S;CAMK2B;LIPE	exploratory_ORA_nominal_DEGs	0.10419360749978915
+GSE180857	down	Aldosterone-regulated sodium reabsorption	2	28	641	20294	2.362706151438546	0.2210580327988218	ATP1A2;ATP1B1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Allograft rejection	0	27	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Alzheimer disease	21	332	641	20294	2.1065345918473186	0.002123616630821479	APOE;ATP6;ATP8;CACNA1S;CHRM3;CHRNA7;COX1;COX2;COX3;CYTB;LPL;MAPK10;MAPT;ND1;ND3;ND4;ND6;NOS1;SLC25A4;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	0.09464519218025182
+GSE180857	down	Amino sugar and nucleotide sugar metabolism	1	44	641	20294	0.7125726744186046	0.7567619780259236	HK2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Aminoacyl-tRNA biosynthesis	20	66	641	20294	13.727508226563048	7.618586531579639e-15	TRNC;TRND;TRNE;TRNF;TRNG;TRNH;TRNI;TRNK;TRNL1;TRNL2;TRNN;TRNP;TRNQ;TRNR;TRNS1;TRNS2;TRNT;TRNV;TRNW;TRNY	exploratory_ORA_nominal_DEGs	4.708286476516217e-12
+GSE180857	down	Amoebiasis	4	81	641	20294	1.596444371954576	0.25321362566770855	CD1D;COL4A3;COL4A4;MUC2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Amphetamine addiction	5	54	641	20294	3.1452958541907328	0.027447117403063933	ADCY5;CAMK2B;GRIA4;MAOB;PPP1R1B	exploratory_ORA_nominal_DEGs	0.3348938208921298
+GSE180857	down	Amyotrophic lateral sclerosis	14	333	641	20294	1.3532920360176588	0.17104941101625828	ATP6;ATP8;COX1;COX2;COX3;CYTB;DNAH12;MAP2K6;ND1;ND3;ND4;ND6;NOS1;NRG2	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	Antigen processing and presentation	0	58	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Apelin signaling pathway	8	124	641	20294	2.1285613117611812	0.043065679984047985	ADCY5;LIPE;MYL2;MYL3;MYLK3;NOS1;PDE3B;SLC8A3	exploratory_ORA_nominal_DEGs	0.4032513671233584
+GSE180857	down	Apoptosis	2	132	641	20294	0.4700373179246419	0.9239524910387185	MAPK10;SPTA1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Arachidonic acid metabolism	1	37	641	20294	0.8514322916666667	0.6953515974543478	PTGDS	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Arginine and proline metabolism	7	44	641	20294	5.853525449739961	0.0004207346839946123	ALDH2;CARNS1;CKMT2;GAMT;MAOB;NOS1;PRODH	exploratory_ORA_nominal_DEGs	0.026001403470867043
+GSE180857	down	Arginine biosynthesis	4	20	641	20294	7.706828885400314	0.0031914227204587163	ASS1;GPT;GPT2;NOS1	exploratory_ORA_nominal_DEGs	0.09861496206217434
+GSE180857	down	Arrhythmogenic right ventricular cardiomyopathy	7	67	641	20294	3.6054416403785488	0.005118986137451892	ACTN2;CACNA1S;CACNG8;CTNNA3;DES;SGCG;SLC8A3	exploratory_ORA_nominal_DEGs	0.10908735975673342
+GSE180857	down	Ascorbate and aldarate metabolism	1	10	641	20294	3.410416666666667	0.27459497136767136	ALDH2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Asthma	0	22	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Autoimmune thyroid disease	0	30	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Autophagy	3	132	641	20294	0.7116716483196034	0.7912744281093633	DAPK2;MAPK10;PRKCQ	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Axon guidance	4	171	641	20294	0.7327010030175128	0.7925907605932132	CAMK2B;PLXNA4;TRPC3;WNT5A	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	B cell receptor signaling pathway	1	75	641	20294	0.41340793918918917	0.910329803773974	CD79B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Bacterial invasion of epithelial cells	2	72	641	20294	0.8756092108204784	0.6684485286172702	ACTR3C;CTNNA3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Basal cell carcinoma	2	54	641	20294	1.1797881304923559	0.5122924546781691	WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Basal transcription factors	0	41	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Base excision repair	0	33	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Bile secretion	3	49	641	20294	2.004259234019354	0.20117554198665086	ADCY5;ATP1A2;ATP1B1	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	Biosynthesis of unsaturated fatty acids	2	24	641	20294	2.792858159055342	0.17472747367643107	ELOVL2;SCD	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	Bladder cancer	2	38	641	20294	1.705529473135107	0.33866767766488076	DAPK2;EGF	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Breast cancer	5	126	641	20294	1.2690368522272468	0.36710276265077135	EGF;ESR2;FGF7;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Butanoate metabolism	3	22	641	20294	4.859099158554694	0.030903554766214043	ALDH5A1;BDH1;HADH	exploratory_ORA_nominal_DEGs	0.3564979137892907
+GSE180857	down	C-type lectin receptor signaling pathway	1	90	641	20294	0.3434691011235955	0.94470268799424	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Calcium signaling pathway	18	194	641	20294	3.197377061141106	4.6023287218009524e-05	ATP2B3;CACNA1I;CACNA1S;CAMK2B;CASQ1;CHRM3;CHRNA7;EGF;FGF7;HRC;MST1R;MYLK3;NOS1;PHKA1;SLC25A4;SLC8A3;TNNC2;TRDN	exploratory_ORA_nominal_DEGs	0.0066710535209477066
+GSE180857	down	Carbohydrate digestion and absorption	4	31	641	20294	4.564451421594279	0.01577009643999957	ATP1A2;ATP1B1;HK2;LCT	exploratory_ORA_nominal_DEGs	0.2214981727254485
+GSE180857	down	Cardiac muscle contraction	15	67	641	20294	9.032163922339642	1.9945431288798495e-09	ACTC1;ATP1A2;ATP1B1;CACNA1S;CACNG8;COX1;COX2;COX3;CYTB;HRC;MYH7;MYL2;MYL3;SLC8A3;TRDN	exploratory_ORA_nominal_DEGs	6.163138268238735e-07
+GSE180857	down	Cell adhesion molecules	2	124	641	20294	0.5010646758510993	0.9064081464110657	CNTN1;NCAM1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cell cycle	1	121	641	20294	0.2543359375	0.9796615840658636	CDKN2C	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cellular senescence	2	145	641	20294	0.42702211716296223	0.9460127358036771	MAP2K6;SLC25A4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Central carbon metabolism in cancer	1	65	641	20294	0.4782470703125	0.8762563461636821	HK2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Chagas disease	1	89	641	20294	0.3473899147727273	0.9428909124373145	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Chemical carcinogenesis	8	172	641	20294	1.501868762763457	0.17838315570511812	ADCY5;CACNA1S;CHRNA7;CYP2A7;EGF;ESR2;FGF7;GSTM1	exploratory_ORA_nominal_DEGs	0.9929287062231806
+GSE180857	down	Chemokine signaling pathway	3	152	641	20294	0.6155140855441712	0.8627686526654871	ADCY5;CCL19;CXCR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cholesterol metabolism	4	41	641	20294	3.3291187576901864	0.039718777861067506	APOE;CETP;LPL;LRP2	exploratory_ORA_nominal_DEGs	0.38962229711332885
+GSE180857	down	Choline metabolism in cancer	2	90	641	20294	0.6958671219234599	0.7816428878709374	EGF;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cholinergic synapse	5	92	641	20294	1.7680546519193234	0.16587147694853155	ADCY5;CACNA1S;CAMK2B;CHRM3;CHRNA7	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	Chronic myeloid leukemia	0	76	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Circadian entrainment	5	82	641	20294	1.9986931307686024	0.11754952115688527	ADCY5;CACNA1I;CAMK2B;GRIA4;NOS1	exploratory_ORA_nominal_DEGs	0.866589445820117
+GSE180857	down	Circadian rhythm	1	30	641	20294	1.0573275862068965	0.6184670761609071	RORC	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Citrate cycle (TCA cycle)	1	28	641	20294	1.1357638888888888	0.5931358107124522	PCK1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cocaine addiction	4	38	641	20294	3.6234185982085143	0.03115030314663705	ADCY5;BDNF;MAOB;PPP1R1B	exploratory_ORA_nominal_DEGs	0.3564979137892907
+GSE180857	down	Collecting duct acid secretion	0	20	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Colorectal cancer	2	84	641	20294	0.7470132447803352	0.7482968071239778	EGF;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Complement and coagulation cascades	4	63	641	20294	2.0854109570816592	0.13781881943215832	C7;CPB2;CR1L;F2RL3	exploratory_ORA_nominal_DEGs	0.9035696911030257
+GSE180857	down	Coronavirus disease	2	193	641	20294	0.31892108907078304	0.9854288354001378	C7;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cortisol synthesis and secretion	3	55	641	20294	1.7724559922835785	0.25136777903401125	ADCY5;CACNA1I;CACNA1S	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cushing syndrome	8	135	641	20294	1.9431030836785212	0.06465065766618866	ADCY5;CACNA1I;CACNA1S;CAMK2B;CDKN2C;PDE11A;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	0.5473165265438985
+GSE180857	down	Cysteine and methionine metabolism	0	44	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Cytokine-cytokine receptor interaction	8	176	641	20294	1.4658090724441435	0.19412556949218485	ACVR1C;CCL19;CNTFR;CXCR2;GHR;IL12RB2;LEP;MSTN	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	Cytosolic DNA-sensing pathway	0	44	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	DNA replication	0	36	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Diabetic cardiomyopathy	15	189	641	20294	2.6824666740112373	0.0010126464980266254	ATP6;ATP8;CAMK2B;COX1;COX2;COX3;CYTB;GYS2;MAPK10;ND1;ND3;ND4;ND6;SLC25A4;SLC2A4	exploratory_ORA_nominal_DEGs	0.05689232143458677
+GSE180857	down	Dilated cardiomyopathy	11	82	641	20294	4.815604739548402	5.240024620059069e-05	ACTC1;ADCY5;CACNA1S;CACNG8;DES;MYH7;MYL2;MYL3;SGCG;SLC8A3;TTN	exploratory_ORA_nominal_DEGs	0.0066710535209477066
+GSE180857	down	Dopaminergic synapse	6	108	641	20294	1.8111162575266326	0.12707055040539902	ADCY5;CAMK2B;GRIA4;MAOB;MAPK10;PPP1R1B	exploratory_ORA_nominal_DEGs	0.87255111278374
+GSE180857	down	Drug metabolism	4	73	641	20294	1.782267422018975	0.19924713192958413	ADH6;CYP2A7;GSTM1;MAOB	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	ECM-receptor interaction	6	79	641	20294	2.534354438571891	0.03873308290292745	COL2A1;COL4A3;COL4A4;COL6A6;FREM2;TNN	exploratory_ORA_nominal_DEGs	0.38608137474208326
+GSE180857	down	Endocrine and other factor-regulated calcium reabsorption	4	43	641	20294	3.158072696534235	0.04610352703323768	ATP1A2;ATP1B1;ATP2B3;SLC8A3	exploratory_ORA_nominal_DEGs	0.4154062347824899
+GSE180857	down	Endocytosis	3	240	641	20294	0.3852228086187056	0.9826987536117752	ACTR3C;CXCR2;IQSEC3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Endometrial cancer	2	56	641	20294	1.1359763519387933	0.531850591819275	CTNNA3;EGF	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Epithelial cell signaling in Helicobacter pylori infection	2	63	641	20294	1.0052592421560327	0.5959865003463631	CXCR2;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Epstein-Barr virus infection	2	176	641	20294	0.35038583994387784	0.9766678751077671	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	ErbB signaling pathway	4	78	641	20294	1.6614196614196615	0.23259264879821734	CAMK2B;EGF;MAPK10;NRG2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Estrogen signaling pathway	2	100	641	20294	0.6245408961706749	0.8286420064155249	ADCY5;ESR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Ether lipid metabolism	0	37	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Fanconi anemia pathway	0	53	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Fat digestion and absorption	1	24	641	20294	1.3335597826086956	0.5373250787761561	AGPAT2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Fatty acid biosynthesis	3	16	641	20294	7.103930552206414	0.012920088182436855	ACACB;ACSL1;FASN	exploratory_ORA_nominal_DEGs	0.21012143412489412
+GSE180857	down	Fatty acid degradation	5	41	641	20294	4.28393605870021	0.009066173059371395	ACADL;ACSL1;ADH6;ALDH2;HADH	exploratory_ORA_nominal_DEGs	0.16008271287690062
+GSE180857	down	Fatty acid elongation	2	24	641	20294	2.792858159055342	0.17472747367643107	ELOVL2;HADH	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	Fc epsilon RI signaling pathway	2	60	641	20294	1.0574173007393017	0.5693315678492585	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Fc gamma R-mediated phagocytosis	2	92	641	20294	0.6803338549817423	0.7918655497863687	ACTR3C;SCIN	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Ferroptosis	1	38	641	20294	0.8283783783783784	0.704991703394604	ACSL1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Fluid shear stress and atherosclerosis	5	124	641	20294	1.290497331007875	0.35452829090776833	ASS1;GSTM1;MAP2K6;MAPK10;NQO1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Focal adhesion	9	187	641	20294	1.5580553975252454	0.13889825348671106	COL2A1;COL4A3;COL4A4;COL6A6;EGF;MAPK10;MYL2;MYLK3;TNN	exploratory_ORA_nominal_DEGs	0.9035696911030257
+GSE180857	down	Folate biosynthesis	0	19	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	FoxO signaling pathway	5	122	641	20294	1.3126915013707467	0.3419726933275292	EGF;MAPK10;PCK1;SGK2;SLC2A4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Fructose and mannose metabolism	3	30	641	20294	3.417972831765935	0.06780257795013331	HK2;PFKFB1;PFKFB3	exploratory_ORA_nominal_DEGs	0.5662431509889512
+GSE180857	down	GABAergic synapse	2	66	641	20294	0.9579910015649452	0.6213856487940554	ADCY5;CACNA1S	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Galactose metabolism	2	23	641	20294	2.926000447127208	0.16339879975281543	HK2;LCT	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	Gap junction	2	77	641	20294	0.8170266040688576	0.7039588656415892	ADCY5;EGF	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Gastric acid secretion	6	57	641	20294	3.6316813339509033	0.008983032095900472	ADCY5;ATP1A2;ATP1B1;CAMK2B;CHRM3;MYLK3	exploratory_ORA_nominal_DEGs	0.16008271287690062
+GSE180857	down	Gastric cancer	6	123	641	20294	1.5777104784978802	0.1938923986152173	CTNNA3;EGF;FGF7;MUC2;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	Glioma	2	70	641	20294	0.901454478505017	0.6533088241370448	CAMK2B;EGF	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Glucagon signaling pathway	8	90	641	20294	3.0163757561746234	0.0075867855756557205	ACACB;CAMK2B;GYS2;PCK1;PDE3B;PFKFB1;PHKA1;PYGM	exploratory_ORA_nominal_DEGs	0.1420798025986435
+GSE180857	down	Glutamatergic synapse	4	94	641	20294	1.3649398220826792	0.34567045093378773	ADCY5;GRIA4;GRIK2;GRM7	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Glutathione metabolism	3	47	641	20294	2.095575662581932	0.18500945897951854	CHAC2;GSTM1;OPLAH	exploratory_ORA_nominal_DEGs	0.9929287062231806
+GSE180857	down	Glycerolipid metabolism	6	48	641	20294	4.411923509561305	0.0038534450095519504	AGPAT2;ALDH2;GPAM;GPAT3;LPL;PNPLA2	exploratory_ORA_nominal_DEGs	0.10354039199578718
+GSE180857	down	Glycerophospholipid metabolism	4	80	641	20294	1.6175328430967528	0.24629616426504067	AGPAT2;GPAM;GPAT3;GPD1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Glycine, serine and threonine metabolism	4	36	641	20294	3.8502747252747254	0.02610604830552629	ALAS2;GAMT;MAOB;SHMT1	exploratory_ORA_nominal_DEGs	0.32925587454724997
+GSE180857	down	Glycolysis / Gluconeogenesis	5	55	641	20294	3.0822327044025157	0.029435350237935073	ADH6;ALDH2;ENO3;HK2;PCK1	exploratory_ORA_nominal_DEGs	0.3498278162893053
+GSE180857	down	Glycosaminoglycan biosynthesis	0	47	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Glycosaminoglycan degradation	0	17	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Glycosphingolipid biosynthesis	0	37	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	26	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Glyoxylate and dicarboxylate metabolism	1	27	641	20294	1.1795072115384615	0.5798473186441081	SHMT1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	GnRH secretion	3	53	641	20294	1.8435423197492162	0.23440373458901034	CACNA1I;CACNA1S;ESR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	GnRH signaling pathway	5	83	641	20294	1.9729680696661829	0.12204436227375048	ADCY5;CACNA1S;CAMK2B;MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	0.8669358147721586
+GSE180857	down	Graft-versus-host disease	0	25	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Growth hormone synthesis, secretion and action	5	103	641	20294	1.5687171094853036	0.22638865312545875	ADCY5;CACNA1S;GHR;MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	HIF-1 signaling pathway	5	100	641	20294	1.6185038066865276	0.20924911016293363	CAMK2B;EGF;ENO3;HK2;PFKFB3	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	Hedgehog signaling pathway	1	51	641	20294	0.61259375	0.8058087442464912	LRP2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Hematopoietic cell lineage	2	74	641	20294	0.8511997913406364	0.6830493703636367	CD1D;CR1L	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Hepatitis B	2	142	641	20294	0.43623966018332216	0.9415393659740099	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Hepatitis C	2	130	641	20294	0.4774305555555556	0.9198819973784742	EGF;NR1H3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Hepatocellular carcinoma	4	150	641	20294	0.8389927098341972	0.7015559973150146	GSTM1;NQO1;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Herpes simplex virus 1 infection	2	456	641	20294	0.13235851723163258	0.999993966479742	ZNF229;ZNF492	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Hippo signaling pathway	4	146	641	20294	0.862803192783072	0.6813070178338507	CTNNA3;FRMD1;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Histidine metabolism	3	17	641	20294	6.596171070309001	0.01532652094370915	ALDH2;CARNS1;MAOB	exploratory_ORA_nominal_DEGs	0.22027418472586638
+GSE180857	down	Homologous recombination	0	41	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Human T-cell leukemia virus 1 infection	4	202	641	20294	0.6170020455734742	0.8848095307899464	ADCY5;CDKN2C;MAPK10;SLC25A4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Human cytomegalovirus infection	3	189	641	20294	0.4921377287895642	0.940342773486474	ADCY5;CXCR2;MAP2K6	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Human immunodeficiency virus 1 infection	2	178	641	20294	0.3463686157348129	0.9779171825581452	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Human papillomavirus infection	8	285	641	20294	0.884037390000057	0.6817484226132424	COL2A1;COL4A3;COL4A4;COL6A6;EGF;TNN;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Huntington disease	15	282	641	20294	1.7397781527084755	0.03500495660474492	ATP6;ATP8;BDNF;COX1;COX2;COX3;CYTB;DNAH12;GRIA4;MAPK10;ND1;ND3;ND4;ND6;SLC25A4	exploratory_ORA_nominal_DEGs	0.37005190743342886
+GSE180857	down	Hypertrophic cardiomyopathy	10	78	641	20294	4.56441689195488	0.00016757182187846574	ACTC1;CACNA1S;CACNG8;DES;MYH7;MYL2;MYL3;SGCG;SLC8A3;TTN	exploratory_ORA_nominal_DEGs	0.011506598435654648
+GSE180857	down	IL-17 signaling pathway	1	70	641	20294	0.4434782608695652	0.8946597575309506	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Inflammatory bowel disease	2	49	641	20294	1.3056304731462058	0.4611112995143665	IL12RB2;RORC	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Inflammatory mediator regulation of TRP channels	5	81	641	20294	2.025095167163191	0.11313503226367955	ADCY5;CAMK2B;MAP2K6;MAPK10;PRKCQ	exploratory_ORA_nominal_DEGs	0.8526518285238287
+GSE180857	down	Influenza A	1	138	641	20294	0.22258211678832115	0.9882559782996415	SLC25A4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Inositol phosphate metabolism	1	70	641	20294	0.4434782608695652	0.8946597575309506	PLCH1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Insulin resistance	9	100	641	20294	3.0612393935178743	0.0043835498300882165	ACACB;GYS2;MAPK10;MLXIPL;NR1H3;PCK1;PRKCQ;PYGM;SLC2A4	exploratory_ORA_nominal_DEGs	0.10419360749978915
+GSE180857	down	Insulin secretion	6	63	641	20294	3.24840447575632	0.014365847097616014	ADCY5;ATP1A2;ATP1B1;CACNA1S;CAMK2B;CHRM3	exploratory_ORA_nominal_DEGs	0.2165388660079682
+GSE180857	down	Insulin signaling pathway	13	123	641	20294	3.6777504342790968	0.00014036432556056573	ACACB;FASN;GYS2;HK2;LIPE;MAPK10;PCK1;PDE3B;PHKA1;PRKAR2B;PYGM;SLC2A4;SORBS1	exploratory_ORA_nominal_DEGs	0.011506598435654648
+GSE180857	down	Intestinal immune network for IgA production	0	34	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	JAK-STAT signaling pathway	5	114	641	20294	1.4096128324966823	0.29221920035034993	CNTFR;EGF;GHR;IL12RB2;LEP	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Kaposi sarcoma-associated herpesvirus infection	2	162	641	20294	0.3813184663536776	0.9658029445275221	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Legionellosis	1	51	641	20294	0.61259375	0.8058087442464912	CR1L	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Leishmaniasis	1	67	641	20294	0.46370738636363634	0.883974460952375	CR1L	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Leukocyte transendothelial migration	2	99	641	20294	0.6310117290224739	0.824387658195481	CTNNA3;MYL2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Linoleic acid metabolism	0	12	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Lipid and atherosclerosis	5	181	641	20294	0.8700060748999429	0.6804398409373034	CAMK2B;CYP2A7;LBP;MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Long-term depression	2	52	641	20294	1.2271048513302034	0.4922037281007633	GRID2;NOS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Long-term potentiation	2	58	641	20294	1.0952939861390565	0.5508663805132471	CAMK2B;PPP1R1A	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Longevity regulating pathway	1	96	641	20294	0.32167763157894735	0.9544296856292931	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Lysine degradation	2	60	641	20294	1.0574173007393017	0.5693315678492585	ALDH2;HADH	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Lysosome	0	119	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	MAPK signaling pathway	9	260	641	20294	1.1007741187150133	0.43768649505581325	BDNF;CACNA1I;CACNA1S;CACNG8;EGF;FGF7;MAP2K6;MAPK10;MAPT	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Malaria	4	43	641	20294	3.158072696534235	0.04610352703323768	CR1L;HBA1;HBA2;HBB	exploratory_ORA_nominal_DEGs	0.4154062347824899
+GSE180857	down	Mannose type O-glycan biosynthesis	0	20	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Measles	1	114	641	20294	0.2701880530973451	0.9745044868498514	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Melanogenesis	4	84	641	20294	1.536342229199372	0.2741918166500931	ADCY5;CAMK2B;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Melanoma	2	61	641	20294	1.039441924617384	0.5783559691391701	EGF;FGF7	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Metabolism of xenobiotics by cytochrome P450	3	42	641	20294	2.364842054497227	0.14631453723618834	ADH6;CYP2A7;GSTM1	exploratory_ORA_nominal_DEGs	0.9321895258965401
+GSE180857	down	MicroRNAs in cancer	1	165	641	20294	0.18568025914634145	0.9950954206028226	TNN	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Mineral absorption	4	45	641	20294	3.003714055978864	0.05302507332494519	ATP1A2;ATP1B1;ATP2B3;SLC8A3	exploratory_ORA_nominal_DEGs	0.4678185015191594
+GSE180857	down	Mismatch repair	0	23	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Mitophagy	1	67	641	20294	0.46370738636363634	0.883974460952375	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Morphine addiction	4	70	641	20294	1.8635650064221492	0.17999317978028212	ADCY5;ADORA1;PDE11A;PDE3B	exploratory_ORA_nominal_DEGs	0.9929287062231806
+GSE180857	down	Mucin type O-glycan biosynthesis	2	30	641	20294	2.193717862731947	0.24459436287993724	GALNT14;GALNT3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	N-Glycan biosynthesis	2	49	641	20294	1.3056304731462058	0.4611112995143665	MGAT4C;TUSC3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	NF-kappa B signaling pathway	4	92	641	20294	1.396103896103896	0.3312668382776821	CCL19;LBP;PRKCQ;ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	NOD-like receptor signaling pathway	1	143	641	20294	0.21468970070422536	0.9900084976163771	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Natural killer cell mediated cytotoxicity	1	88	641	20294	0.35140086206896554	0.9410198710303285	ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Necroptosis	4	130	641	20294	0.9731628915302385	0.5910313390571945	CAMK2B;MAPK10;PYGM;SLC25A4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Neuroactive ligand-receptor interaction	13	173	641	20294	2.521984474522293	0.0034456464939950464	ADORA1;CHRM3;CHRNA7;CHRNG;F2RL3;GHR;GRIA4;GRID2;GRIK2;GRM7;LEP;OPRL1;UTS2B	exploratory_ORA_nominal_DEGs	0.10140045396613993
+GSE180857	down	Neurotrophin signaling pathway	3	113	641	20294	0.8354089484183528	0.6970560056182522	BDNF;CAMK2B;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Neutrophil extracellular trap formation	2	164	641	20294	0.3765721903437083	0.9676099971422035	CR1L;SLC25A4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Nicotinate and nicotinamide metabolism	0	32	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Nicotine addiction	2	23	641	20294	2.926000447127208	0.16339879975281543	CHRNA7;GRIA4	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	Nitrogen metabolism	2	14	641	20294	5.122848200312989	0.07054082741787028	CA3;CA9	exploratory_ORA_nominal_DEGs	0.5812564179232511
+GSE180857	down	Non-alcoholic fatty liver disease	9	142	641	20294	2.0900352146188257	0.036470355542947294	CEBPA;COX1;COX2;COX3;CYTB;LEP;MAPK10;MLXIPL;NR1H3	exploratory_ORA_nominal_DEGs	0.37005190743342886
+GSE180857	down	Non-homologous end-joining	0	12	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Non-small cell lung cancer	1	71	641	20294	0.4371205357142857	0.897998518182783	EGF	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Notch signaling pathway	0	53	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Nucleotide excision repair	0	46	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Olfactory transduction	3	48	641	20294	2.0489028213166143	0.19304990317811424	CAMK2B;OR1K1;SLC8A3	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	One carbon pool by folate	2	20	641	20294	3.414188836724048	0.1303375794325899	ALDH1L1;SHMT1	exploratory_ORA_nominal_DEGs	0.8771120263001811
+GSE180857	down	Oocyte meiosis	2	117	641	20294	0.5317547798870518	0.8880213286477487	ADCY5;CAMK2B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Osteoclast differentiation	2	119	641	20294	0.522611452188917	0.8935910624762013	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Other glycan degradation	0	15	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Other types of O-glycan biosynthesis	2	44	641	20294	1.4614352783366868	0.4069259162331207	GALNT14;GALNT3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Ovarian steroidogenesis	1	37	641	20294	0.8514322916666667	0.6953515974543478	ADCY5	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Oxidative phosphorylation	10	120	641	20294	2.8155885319118283	0.004760371887941559	ATP6;ATP8;COX1;COX2;COX3;CYTB;ND1;ND3;ND4;ND6	exploratory_ORA_nominal_DEGs	0.10506820809813869
+GSE180857	down	Oxytocin signaling pathway	6	134	641	20294	1.4413139763779528	0.2496818306018558	ADCY5;CACNA1S;CACNG8;CAMK2B;MYL6B;MYLK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	PD-L1 expression and PD-1 checkpoint pathway in cancer	4	85	641	20294	1.5172975172975174	0.2812497055940684	EGF;MAP2K6;PRKCQ;ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	PI3K-Akt signaling pathway	12	291	641	20294	1.3247858864557156	0.21163497840159876	BDNF;COL2A1;COL4A3;COL4A4;COL6A6;EGF;FGF7;GHR;GYS2;PCK1;SGK2;TNN	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	PPAR signaling pathway	9	61	641	20294	5.367849318403116	0.00011829576196605199	ACADL;ACSL1;AQP7;LPL;NR1H3;PCK1;PLIN5;SCD;SORBS1	exploratory_ORA_nominal_DEGs	0.011506598435654648
+GSE180857	down	Pancreatic cancer	2	76	641	20294	0.8281097999407858	0.6971197200128482	EGF;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Pancreatic secretion	7	66	641	20294	3.6667379564775704	0.004709339668183287	ADCY5;ATP1A2;ATP1B1;ATP2B3;CHRM3;CLCA2;CPB2	exploratory_ORA_nominal_DEGs	0.10506820809813869
+GSE180857	down	Pantothenate and CoA biosynthesis	1	18	641	20294	1.8047794117647058	0.43895885533821766	ALDH2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Parathyroid hormone synthesis, secretion and action	2	93	641	20294	0.6728232643725601	0.7968168324008367	ADCY5;GCM2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Parkinson disease	16	226	641	20294	2.3701942857142857	0.0022972134024332965	ADCY5;ATP6;ATP8;CAMK2B;COX1;COX2;COX3;CYTB;MAOB;MAPK10;MAPT;ND1;ND3;ND4;ND6;SLC25A4	exploratory_ORA_nominal_DEGs	0.09464519218025182
+GSE180857	down	Pathogenic Escherichia coli infection	3	175	641	20294	0.5325781876503609	0.9176114879082025	ACTR3C;MAPK10;MYH14	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Pathways in cancer	17	459	641	20294	1.1841099605522682	0.2847039557089993	ADCY5;CAMK2B;CEBPA;COL4A3;COL4A4;CTNNA3;DAPK2;EGF;ESR2;F2RL3;FGF7;GSTM1;IL12RB2;MAPK10;NQO1;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Pathways of neurodegeneration	25	424	641	20294	1.9584269114344302	0.002215135486125404	ATP6;ATP8;BDNF;CACNA1S;CAMK2B;CHRM3;CHRNA7;COX1;COX2;COX3;CYTB;DNAH12;GRIA4;MAP2K6;MAPK10;MAPT;ND1;ND3;ND4;ND6;NOS1;SLC25A4;TRPC3;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	0.09464519218025182
+GSE180857	down	Pentose and glucuronate interconversions	0	13	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Pentose phosphate pathway	0	25	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Peroxisome	2	74	641	20294	0.8511997913406364	0.6830493703636367	ACSL1;PECR	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Pertussis	1	63	641	20294	0.49372479838709676	0.8680256699283958	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Phagosome	2	135	641	20294	0.45936437337475144	0.9296944725827184	DYNC1I1;NOS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Phenylalanine metabolism	1	11	641	20294	3.06921875	0.29751868579053287	MAOB	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Phosphatidylinositol signaling system	0	89	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Phospholipase D signaling pathway	5	133	641	20294	1.1992064661949686	0.4110727388617531	ADCY5;AGPAT2;CXCR2;EGF;GRM7	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Phototransduction	0	14	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Platelet activation	3	112	641	20294	0.8431163900951942	0.6913065765253532	ADCY5;F2RL3;MYLK3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Porphyrin and chlorophyll metabolism	1	24	641	20294	1.3335597826086956	0.5373250787761561	ALAS2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Primary bile acid biosynthesis	0	14	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Primary immunodeficiency	1	27	641	20294	1.1795072115384615	0.5798473186441081	ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Prion disease	15	250	641	20294	1.979946978451499	0.013533378902061136	ATP6;ATP8;C7;CACNA1S;COX1;COX2;COX3;CYTB;MAPK10;NCAM1;ND1;ND3;ND4;ND6;SLC25A4	exploratory_ORA_nominal_DEGs	0.2144520041403534
+GSE180857	down	Progesterone-mediated oocyte maturation	3	94	641	20294	1.010816769437459	0.5738649954399841	ADCY5;MAPK10;PDE3B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Prolactin signaling pathway	2	61	641	20294	1.039441924617384	0.5783559691391701	ESR2;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Propanoate metabolism	2	33	641	20294	1.981119693068807	0.28003268253509855	ACACB;ACSS3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Prostate cancer	1	92	641	20294	0.335885989010989	0.9481558800636787	EGF	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Proteasome	0	43	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Protein digestion and absorption	10	78	641	20294	4.56441689195488	0.00016757182187846574	ATP1A2;ATP1B1;COL19A1;COL2A1;COL4A3;COL4A4;COL6A6;CPB2;MEP1B;SLC8A3	exploratory_ORA_nominal_DEGs	0.011506598435654648
+GSE180857	down	Protein export	0	23	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Protein processing in endoplasmic reticulum	2	163	641	20294	0.3789305883610844	0.9667182625050371	MAPK10;TUSC3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Proteoglycans in cancer	3	187	641	20294	0.4975381627368134	0.9374950321123782	CAMK2B;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Proximal tubule bicarbonate reclamation	3	19	641	20294	5.771061912225705	0.02084615685378483	ATP1A2;ATP1B1;PCK1	exploratory_ORA_nominal_DEGs	0.2683942694924797
+GSE180857	down	Purine metabolism	4	117	641	20294	1.0858420972200997	0.5076525741945557	ADCY5;ADSS1;PDE11A;PDE3B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Pyrimidine metabolism	0	53	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Pyruvate metabolism	5	43	641	20294	4.058051969546508	0.01106237206857279	ACACB;ADH6;ALDH2;LDHD;PCK1	exploratory_ORA_nominal_DEGs	0.18878828932956077
+GSE180857	down	RIG-I-like receptor signaling pathway	1	50	641	20294	0.6251275510204082	0.7994588694855873	MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	RNA degradation	1	73	641	20294	0.4249348958333333	0.9043623917110319	ENO3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	RNA polymerase	0	31	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	RNA transport	0	162	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Rap1 signaling pathway	5	188	641	20294	0.8364264357150222	0.7120492630085984	ADCY5;EGF;F2RL3;FGF7;MAP2K6	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Ras signaling pathway	6	193	641	20294	0.9835866773337825	0.5732210370213959	BDNF;EGF;FGF7;KSR2;MAPK10;ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Regulation of actin cytoskeleton	8	190	641	20294	1.3520823568216933	0.25328312219992116	ACTR3C;CHRM3;EGF;FGF7;MYH14;MYL2;MYLK3;SCIN	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Regulation of lipolysis in adipocytes	6	49	641	20294	4.309100897271562	0.00427628901052981	ADCY5;ADORA1;AQP7;LIPE;PDE3B;PNPLA2	exploratory_ORA_nominal_DEGs	0.10419360749978915
+GSE180857	down	Relaxin signaling pathway	5	115	641	20294	1.396726700971984	0.2983783823552947	ADCY5;COL4A3;COL4A4;MAPK10;NOS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Renal cell carcinoma	0	66	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Renin secretion	5	57	641	20294	2.963382922109337	0.03367840409939703	ADCY5;ADORA1;CACNA1S;CLCA2;PDE3B	exploratory_ORA_nominal_DEGs	0.37005190743342886
+GSE180857	down	Renin-angiotensin system	0	16	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Retinol metabolism	5	32	641	20294	5.714535290006988	0.003073328694509941	ADH6;CYP2A7;RDH10;RDH5;RETSAT	exploratory_ORA_nominal_DEGs	0.09861496206217434
+GSE180857	down	Retrograde endocannabinoid signaling	9	124	641	20294	2.4194001100715465	0.016909772209249947	ADCY5;CACNA1S;GRIA4;MAPK10;ND1;ND3;ND4;ND6;RIMS1	exploratory_ORA_nominal_DEGs	0.22717911359383625
+GSE180857	down	Rheumatoid arthritis	0	72	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Ribosome	2	135	641	20294	0.45936437337475144	0.9296944725827184	RNR1;RNR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Ribosome biogenesis in eukaryotes	3	82	641	20294	1.1650728145708504	0.4817342476119968	RCL1;RNR1;RNR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	SNARE interactions in vesicular transport	0	33	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Salivary secretion	6	65	641	20294	3.137968770852796	0.016572372997267593	ADCY5;ATP1A2;ATP1B1;ATP2B3;CHRM3;NOS1	exploratory_ORA_nominal_DEGs	0.22717911359383625
+GSE180857	down	Salmonella infection	5	237	641	20294	0.6581069724571676	0.8724577584682622	ACTR3C;DYNC1I1;MAP2K6;MAPK10;MYL2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Selenocompound metabolism	0	17	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Serotonergic synapse	3	81	641	20294	1.18006993006993	0.4736282663298158	ADCY5;CACNA1S;MAOB	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Shigellosis	5	230	641	20294	0.6788259958071279	0.8555389324189742	ACTR3C;HK2;MAPK10;MYL2;PRKCQ	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Signaling pathways regulating pluripotency of stem cells	3	117	641	20294	0.80593136446131	0.7192420877597775	ACVR1C;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Small cell lung cancer	2	90	641	20294	0.6958671219234599	0.7816428878709374	COL4A3;COL4A4	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Sphingolipid metabolism	1	42	641	20294	0.7474085365853659	0.740600865877379	ASAH2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Sphingolipid signaling pathway	3	112	641	20294	0.8431163900951942	0.6913065765253532	ADORA1;ASAH2;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Spinocerebellar ataxia	3	128	641	20294	0.7345956112852664	0.7737313058455286	MAPK10;SLC25A4;TRPC3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Spliceosome	0	132	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Staphylococcus aureus infection	0	49	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Starch and sucrose metabolism	4	25	641	20294	5.870374523435748	0.007355957285063812	GYG2;GYS2;HK2;PYGM	exploratory_ORA_nominal_DEGs	0.14206192506779486
+GSE180857	down	Steroid biosynthesis	1	18	641	20294	1.8047794117647058	0.43895885533821766	TM7SF2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Steroid hormone biosynthesis	0	29	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Sulfur metabolism	0	10	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Synaptic vesicle cycle	1	62	641	20294	0.5018442622950819	0.8637075878715381	RIMS1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Systemic lupus erythematosus	1	114	641	20294	0.2701880530973451	0.9745044868498514	C7	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	T cell receptor signaling pathway	3	92	641	20294	1.0336374203092529	0.559223602351145	MAPK10;PRKCQ;ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	TGF-beta signaling pathway	1	83	641	20294	0.37292301829268293	0.9307056796902868	ACVR1C	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	TNF signaling pathway	2	104	641	20294	0.5999263555187333	0.8447454762335758	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Taste transduction	2	49	641	20294	1.3056304731462058	0.4611112995143665	CHRM3;SCN3A	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Terpenoid backbone biosynthesis	0	21	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Th1 and Th2 cell differentiation	4	78	641	20294	1.6614196614196615	0.23259264879821734	IL12RB2;MAPK10;PRKCQ;ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Th17 cell differentiation	4	92	641	20294	1.396103896103896	0.3312668382776821	MAPK10;PRKCQ;RORC;ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Thermogenesis	16	216	641	20294	2.489984	0.001447605645429675	ACSL1;ADCY5;ATP6;ATP8;COX1;COX14;COX2;COX3;CYTB;KLB;LIPE;ND1;ND3;ND4;ND6;PNPLA2	exploratory_ORA_nominal_DEGs	0.07455169073962827
+GSE180857	down	Thiamine metabolism	0	12	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Thyroid cancer	0	36	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Thyroid hormone signaling pathway	4	113	641	20294	1.125919951608025	0.48049417645238424	ATP1A2;ATP1B1;DIO3;MYH7	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Thyroid hormone synthesis	4	61	641	20294	2.158803602412625	0.12658739421053755	ADCY5;ATP1A2;ATP1B1;LRP2	exploratory_ORA_nominal_DEGs	0.87255111278374
+GSE180857	down	Tight junction	7	145	641	20294	1.561342751337265	0.1756091886897713	ACTR3C;CD1D;EPB41L4B;MAPK10;MYH14;MYL2;MYL6B	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	Toll-like receptor signaling pathway	3	80	641	20294	1.1954565810365183	0.46546476112010754	LBP;MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Toxoplasmosis	2	104	641	20294	0.5999263555187333	0.8447454762335758	MAP2K6;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Transcriptional misregulation in cancer	3	164	641	20294	0.5692867851788391	0.8944877568945631	CDKN2C;CEBPA;EYA1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Tryptophan metabolism	3	35	641	20294	2.8831798589341693	0.09758543080433277	ALDH2;HADH;MAOB	exploratory_ORA_nominal_DEGs	0.7731768748343288
+GSE180857	down	Tuberculosis	4	148	641	20294	0.8507326007326007	0.6915494569938853	CAMK2B;CR1L;LBP;MAPK10	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Type I diabetes mellitus	0	29	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Type II diabetes mellitus	3	37	641	20294	2.713304444034667	0.11074723638520387	HK2;MAPK10;SLC2A4	exploratory_ORA_nominal_DEGs	0.8526518285238287
+GSE180857	down	Tyrosine metabolism	2	26	641	20294	2.5598591549295775	0.19772566682671508	ADH6;MAOB	exploratory_ORA_nominal_DEGs	0.9996839032338799
+GSE180857	down	Ubiquinone and other terpenoid-quinone biosynthesis	1	10	641	20294	3.410416666666667	0.27459497136767136	NQO1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Ubiquitin mediated proteolysis	0	134	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	VEGF signaling pathway	0	54	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Valine, leucine and isoleucine degradation	2	45	641	20294	1.427375623248535	0.4179824633712634	ALDH2;HADH	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Various types of N-glycan biosynthesis	2	35	641	20294	1.8608621425522833	0.30360347178360747	MGAT4C;TUSC3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Vascular smooth muscle contraction	6	106	641	20294	1.8475275590551181	0.11914557651976529	ADCY5;CACNA1S;MYH14;MYL6B;MYLK3;PRKCQ	exploratory_ORA_nominal_DEGs	0.866589445820117
+GSE180857	down	Vasopressin-regulated water reabsorption	1	38	641	20294	0.8283783783783784	0.704991703394604	DYNC1I1	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Vibrio cholerae infection	0	45	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Viral carcinogenesis	1	184	641	20294	0.16623975409836064	0.9973488354011378	SCIN	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Viral myocarditis	2	55	641	20294	1.1574689225499748	0.52213866885342	MYH7;SGCG	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Viral protein interaction with cytokine and cytokine receptor	2	61	641	20294	1.039441924617384	0.5783559691391701	CCL19;CXCR2	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Vitamin digestion and absorption	1	18	641	20294	1.8047794117647058	0.43895885533821766	SLC19A3	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Wnt signaling pathway	6	143	641	20294	1.3460083912868557	0.2982631673266522	CAMK2B;CTNND2;MAPK10;RSPO3;WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	Yersinia infection	4	132	641	20294	0.9578591051805337	0.6031031741391812	ACTR3C;MAP2K6;MAPK10;ZAP70	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	alpha-Linolenic acid metabolism	0	14	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	beta-Alanine metabolism	2	24	641	20294	2.792858159055342	0.17472747367643107	ALDH2;CARNS1	exploratory_ORA_nominal_DEGs	0.9866043510025333
+GSE180857	down	cAMP signaling pathway	13	169	641	20294	2.5871815286624202	0.002816430679048665	ADCY5;ADORA1;ATP1A2;ATP1B1;ATP2B3;BDNF;CACNA1S;CAMK2B;GRIA4;LIPE;MAPK10;PDE3B;PPP1R1B	exploratory_ORA_nominal_DEGs	0.09861496206217434
+GSE180857	down	cGMP-PKG signaling pathway	11	143	641	20294	2.5821428571428573	0.005762966354180002	ADCY5;ADORA1;ATP1A2;ATP1B1;ATP2B3;CACNA1S;MYH7;MYLK3;PDE3B;SLC25A4;SLC8A3	exploratory_ORA_nominal_DEGs	0.11871710689610804
+GSE180857	down	mRNA surveillance pathway	0	91	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	mTOR signaling pathway	2	142	641	20294	0.43623966018332216	0.9415393659740099	WNT5A;WNT8B	exploratory_ORA_nominal_DEGs	1.0
+GSE180857	down	p53 signaling pathway	0	69	641	20294	0.0	1.0		exploratory_ORA_nominal_DEGs	1.0

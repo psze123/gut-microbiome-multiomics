@@ -1,0 +1,120 @@
+{
+  "project_name": "dRCT_Gut_Microbiome_Multiomics",
+  "seed": 20261201,
+  "harmonization_notes": {
+    "genome_build": "FinnGen R12 summary statistics use GRCh38 (#chrom, pos, ref, alt, rsids), whereas DMP microbial GWAS (GCST90027446-GCST90027857) use GRCh37. Instruments are matched via normalized rsID with effect/other allele strand harmonization (excluding palindromic SNPs with 0.42 < EAF < 0.58) or coordinate liftover via pyliftover.",
+    "streaming_extraction": "Exposure GWAS summary statistics are filtered in streaming chunks (P < 1e-5 for microbial traits and discovery exposures; P < 5e-8 for reverse MR and cis-pQTLs) and stored as indexed Parquet files."
+  },
+  "datasets": {
+    "outcome_gwas": {
+      "primary": {
+        "id": "finngen_R12_M13_ROTATORCUFF",
+        "phenotype": "Rotator cuff syndrome / tear",
+        "build": "GRCh38",
+        "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_ROTATORCUFF.gz",
+        "size_mb": 779.9,
+        "verified_http_200": true
+      },
+      "backup_replication": {
+        "id": "finngen_R11_M13_ROTATORCUFF",
+        "url": "https://storage.googleapis.com/finngen-public-data-r11/summary_stats/finngen_R11_M13_ROTATORCUFF.gz",
+        "ukb_opengwas_ids": ["ukb-b-11146", "finn-b-M13_ROTATORCUFF"]
+      }
+    },
+    "exposure_microbiome_gwas": {
+      "dmp_species_and_pathways": {
+        "study": "Lopera-Maya et al., Nature Genetics 2022 (Dutch Microbiome Project, n=7,738)",
+        "accession_range": "GCST90027446 to GCST90027857 (207 microbial taxa down to species + 205 MetaCyc microbial metabolic pathways)",
+        "build": "GRCh37",
+        "ftp_pattern": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90027001-GCST90028000/{GCST_ID}/",
+        "catalog_api": "https://www.ebi.ac.uk/gwas/rest/api/studies/{GCST_ID}"
+      },
+      "finrisk_species_validation": {
+        "study": "Qin et al., Nature Genetics 2022 (FINRISK, n=5,959, 473 microbial taxa)",
+        "accession_range": "GCST90032172 to GCST90032644"
+      }
+    },
+    "mediator_gwas": {
+      "plasma_metabolites_clsa": {
+        "study": "Chen et al., Nature Genetics 2023 (1,091 blood metabolites + 309 metabolite ratios)",
+        "accession_range": "GCST90199621 to GCST90201020"
+      },
+      "inflammatory_proteins": {
+        "study": "Zhao et al., Nature Immunology 2023 (91 circulating inflammatory proteins)",
+        "accession_range": "GCST90274758 to GCST90274848"
+      }
+    },
+    "clinical_drct_cohort": {
+      "fecal_16s_sra": {
+        "bioproject": "PRJNA1512149",
+        "reference_pmid": "42746055",
+        "reference_pmcid": "PMC13574957",
+        "reference_doi": "10.3389/fmicb.2026.1927912",
+        "sample_count": 121,
+        "groups": "60 symptomatic dRCT patients (sample_alias prefix RCT*) vs 61 matched healthy controls (sample_alias prefix Control*)",
+        "ena_direct_fastq_manifest_api": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1512149&result=read_run&fields=run_accession,sample_accession,sample_alias,sample_title,read_count,fastq_ftp,fastq_md5&format=json",
+        "verified_http_200": true
+      },
+      "paired_plasma_metabolomics": {
+        "omix_id": "OMIX019696",
+        "primary_source": "EuropePMC PMC13574957 / Frontiers DOI 10.3389/fmicb.2026.1927912 full-text & supplementary tables (309 pos + 226 neg differential metabolites)",
+        "backup_cncb_api": "https://ngdc.cncb.ac.cn/omix/release/OMIX019696"
+      },
+      "human_tendon_tissue_metabolomics": {
+        "id": "MTBLS10869",
+        "reference_pmid": "42660868",
+        "reference_pmcid": "PMC13522621",
+        "source": "EBI MetaboLights REST API (https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS10869) and PMC13522621 supplementary source data"
+      }
+    },
+    "human_tendon_bulk_transcriptomics": {
+      "degenerative_vs_traumatic_tendon": {
+        "gse": "GSE180836",
+        "n_samples": 31,
+        "design": "Human shoulder tendon RNA-seq explicitly stratified into Degenerative Rotator Cuff Tears vs Traumatic Rotator Cuff Tears",
+        "ncbi_raw_counts_url": "https://www.ncbi.nlm.nih.gov/geo/download/?type=rnaseq_counts&acc=GSE180836&format=file&file=GSE180836_raw_counts_GRCh38.p13_NCBI.tsv.gz",
+        "series_matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE180nnn/GSE180836/matrix/GSE180836_series_matrix.txt.gz",
+        "suppl_tar_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE180nnn/GSE180836/suppl/GSE180836_RAW.tar"
+      },
+      "paired_subacromial_bursa": {
+        "gse": "GSE180857",
+        "n_samples": 31,
+        "design": "Paired human subacromial bursal tissue RNA-seq from the exact same degenerative vs traumatic rotator cuff tear cohort",
+        "ncbi_raw_counts_url": "https://www.ncbi.nlm.nih.gov/geo/download/?type=rnaseq_counts&acc=GSE180857&format=file&file=GSE180857_raw_counts_GRCh38.p13_NCBI.tsv.gz",
+        "series_matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE180nnn/GSE180857/matrix/GSE180857_series_matrix.txt.gz"
+      },
+      "external_validation_cohorts": [
+        {"gse": "GSE26051", "n_samples": 46, "design": "23 human chronic tendinopathy/rotator cuff tendon vs 23 normal tendon"},
+        {"gse": "GSE199484", "n_samples": 20, "design": "Human torn rotator cuff tendon vs control mRNA/lncRNA"},
+        {"gse": "GSE298211", "n_samples": 13, "design": "Symptomatic vs asymptomatic human tendons RNA-seq"}
+      ]
+    },
+    "human_tendon_singlecell_epigenomics": {
+      "tspc_scrna": {
+        "gse": "GSE150482",
+        "zenodo_processed_backup": "https://zenodo.org/api/records/20324213",
+        "suppl_tar_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE150nnn/GSE150482/suppl/GSE150482_RAW.tar",
+        "design": "Normal vs diseased human tendon stem/progenitor cells (TSPCs) scRNA-seq"
+      },
+      "tendinopathy_multimodal_scrna_scatac": {
+        "gse": "GSE213803",
+        "suppl_tar_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213803/suppl/GSE213803_RAW.tar",
+        "design": "Human tendinopathy 10x Multiome (scRNA-seq + scATAC-seq)"
+      },
+      "supraspinatus_fap_scrna": {
+        "gse": "GSE227548",
+        "suppl_tar_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE227nnn/GSE227548/suppl/GSE227548_RAW.tar",
+        "design": "Human supraspinatus muscle & fibroadipogenic progenitors (FAPs) scRNA-seq"
+      }
+    },
+    "metabolic_models_and_knowledge_bases": {
+      "micom_agora2_db": {
+        "query_api": "https://zenodo.org/api/records?q=agora2%20micom",
+        "spectragap_agora2": "https://zenodo.org/api/records/24671648"
+      },
+      "gutmgene_v2": {
+        "page": "https://bio-computing.hrbmu.edu.cn/gutmgene/download.jsp"
+      }
+    }
+  }
+}
