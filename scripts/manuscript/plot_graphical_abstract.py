@@ -115,8 +115,8 @@ def headings(svg):
         path(guides, f"M{cx-2.5} 23.5 L{cx+2.5} 28 L{cx-2.5} 32.5",
              stroke="#94A3B8", width=1.6, stroke_linecap="round", stroke_linejoin="round")
 
-    note = "No host germline causality "
-    methods = "(MR & colocalization)"
+    note = "No MR or coloc support "
+    methods = "(tested traits & loci)"
     # Measure the native Arial advances at 100x for subpixel precision.
     font = ImageFont.truetype(str(FONT / "arial.ttf"), 1200)
     text_width = font.getlength(note + methods) / 100
@@ -133,7 +133,8 @@ def headings(svg):
 
 def pathway_table(svg):
     g=group(svg,id="cellular-localization")
-    label(g,628,211.5,"Cellular localization",14.4,MUTED,font_weight="bold")
+    label(g,626,198.5,"Candidate target cells",13.8,MUTED,font_weight="bold")
+    label(g,626,214.5,"(tendon & muscle atlases)",11.2,"#64748B")
     element(g,"rect",id="localization-card",x=624,y=224,width=160,height=242,rx=8,
             fill="#F8FAFC",stroke="#E2E8F0",stroke_width=1)
     for divider_y in (315,397):
@@ -170,13 +171,13 @@ def translation(svg, names, predictor, comparison, threshold, candidate):
         element(g,"rect",x=TRACK_LEFT,y=y,width=3.5,height=h,fill=accent)
     inset = TRACK_LEFT + 14
     module(*TRACK_A,TEAL)
-    label(g,inset,207,[("Track A",{"fill":TEAL,**BOLD}),("\u00a0\u00a0|\u00a0\u00a0Postbiotic Metabolite Restoration",BOLD)],15.0)
+    label(g,inset,207,[("Track A",{"fill":TEAL,**BOLD}),("\u00a0\u00a0|\u00a0\u00a0Local Small-Molecule Hypothesis",BOLD)],14.8)
     centers = [TRACK_LEFT + fraction*(TRACK_RIGHT-TRACK_LEFT) for fraction in (.18,.50,.81)]
     molecules(g,names,centers)
     module(*TRACK_B,"#475569")
     label(g,inset,424,[("Track B",{"fill":"#475569",**BOLD}),("\u00a0\u00a0|\u00a0\u00a0Host-Stratified Live Biotherapeutics",BOLD)],15.0)
-    label(g,inset,454,[("Net-gain regime:\u00a0",{}),("Baseline\u00a0",BOLD),(predictor,ITALIC_BOLD),
-                      (f"\u00a0{comparison}\u00a0{threshold}",BOLD),("\u00a0(mean Δ > 0)",{"fill":MUTED})],10.3)
+    label(g,inset,454,[("Fitted mean crosses 0:\u00a0",{}),("Baseline\u00a0",BOLD),(predictor,ITALIC_BOLD),
+                      (f"\u00a0=\u00a0{threshold}",BOLD)],10.3)
     label(g,inset,479,[("Candidate intervention:\u00a0",{}),("Butyrate-producing LBP (",BOLD),
                       (candidate,ITALIC_BOLD),(")",BOLD)],11.6)
 
@@ -303,7 +304,7 @@ def chromium_export(svg_path, pdf_path):
                 cell_padding = right - right_edge("Macrophages / TSPC /")
                 target_padding = right - right_edge("HDAC1–3 / TGF-β")
                 assert min(cell_padding, target_padding) >= 11.5, (cell_padding, target_padding)
-                line = pg.locator("#translation text").filter(has_text="mean Δ > 0")
+                line = pg.locator("#translation text").filter(has_text="Fitted mean crosses 0")
                 padding = TRACK_RIGHT-line.evaluate("(node) => node.getBoundingClientRect().right")
                 assert padding >= 10
                 print(f"Lens-to-card gap {left-611:.1f}, Macrophages/TSPC right padding {cell_padding:.1f}, "

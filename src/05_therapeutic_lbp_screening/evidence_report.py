@@ -457,7 +457,7 @@ def deliver(figures_only=False):
             g.fill_between(grid, fitted - half_ci, fitted + half_ci, color=OCHRE_GOLD, alpha=.14, lw=0)
             crossing = -fit.intercept / fit.slope
             g.axvline(crossing, ls=':', color=OCHRE_GOLD, lw=1.1)
-            g.annotate(f'Net-gain window\n< {crossing:.1f}%', (crossing, .98),
+            g.annotate(f'Fitted mean Δ = 0\n({crossing:.1f}%)', (crossing, .98),
                        xycoords=('data', 'axes fraction'), xytext=(-4, 0), textcoords='offset points',
                        ha='right', va='top', size=8.8, color='#745726')
         g.scatter(x, y, s=16, alpha=.74, color=colors[arm], edgecolors='white', linewidths=.3,
@@ -520,14 +520,14 @@ def deliver(figures_only=False):
 
     card(.002, .30, .204, .40, 'Cohort depletion & ecology',
          '$\\mathit{Blautia}$ / $\\mathit{Anaerostipes}$ depleted\nSpecies model ≠ strain', SLATE_BLUE, origin=True)
-    card(.263, .55, .222, .38, 'Track A: Postbiotic monomers',
+    card(.263, .55, .222, .38, 'Track A: Local probe hypothesis',
          'ILA / IAld (plasma ↓); butyrate\n(bursal/tendon exposure untested)', SAGE_TEAL)
     card(.530, .55, .193, .38, 'Receptor / effector axes',
          'AHR → NFE2L2\nHDAC1–3 → chromatin', SAGE_TEAL)
-    card(.767, .55, .231, .38, 'Local target cells',
+    card(.767, .55, .231, .38, 'Candidate cells (tendon/muscle)',
          'TSPC C7; macrophages\nCD74$^{+}$ / CD55$^{+}$ / MYL9$^{+}$ FAPs', SAGE_TEAL)
     card(.263, .075, .222, .38, 'Track B: Stratified LBP screen',
-         'Low baseline $\\mathit{Faecalibacterium}$\n($\\mathit{A.\\ caccae}$ net-gain regime)', DUSTY_PLUM)
+         'Low baseline $\\mathit{Faecalibacterium}$\n(fitted mean Δ = 0 at 14.1%)', DUSTY_PLUM)
     card(.530, .075, .468, .38, 'Strain-level preclinical evaluation',
          'Representative-genome AMR/hemolysin triage;\nin vivo engraftment & tendon rescue', DUSTY_PLUM)
     arrow((.206, .53), (.263, .74), SAGE_TEAL, dashed=True, curve=-.20)

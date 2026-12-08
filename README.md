@@ -1,8 +1,8 @@
-# Multiomics Integration and Community Metabolic Modeling in Degenerative Rotator Cuff Tears
+# Community Metabolic Modeling and Multiomics in Degenerative Rotator Cuff Tears
 
 Analysis code, environment specifications, summary tables, publication figures, and supplemental workbook accompanying:
 
-> **Multiomics integration and community metabolic modeling delineate gut ecological constraints and compartmentalized host targets in degenerative rotator cuff tears**
+> **Community metabolic modeling and multiomics identify resident gut competition and subacromial bursal targets in degenerative rotator cuff tears**
 
 ---
 

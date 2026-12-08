@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this analysis pipeline or archived summary datasets, please cite the accompanying manuscript and repository."
-title: "Multiomics integration and community metabolic modeling delineate gut ecological constraints and compartmentalized host targets in degenerative rotator cuff tears"
+title: "Community metabolic modeling and multiomics identify resident gut competition and subacromial bursal targets in degenerative rotator cuff tears"
 type: software
 version: 1.0.0
 date-released: "2026-12-09"
