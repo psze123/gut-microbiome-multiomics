@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this analysis pipeline or archived summary datasets, please cite the accompanying manuscript and repository."
-title: "Community metabolic modeling and multiomics identify resident gut competition and subacromial bursal targets in degenerative rotator cuff tears"
+title: "Individualized gut community metabolic modeling and shoulder multiomics in degenerative rotator cuff tears"
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.24988315"
 date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/psze123/gut-microbiome-multiomics"
@@ -10,9 +11,10 @@ keywords:
   - degenerative rotator cuff tear
   - gut microbiome
   - community genome-scale metabolic modeling
+  - ecological competition
+  - subacromial bursa
   - MICOM
   - AGORA2
-  - Mendelian randomization
   - Anaerostipes caccae
   - indole-3-lactic acid
 authors:
@@ -31,7 +33,7 @@ authors:
   - given-names: Xin
     family-names: Xu
     affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
-  - given-names: Jieping
+  - given-names: Jiepin
     family-names: Lei
     affiliation: "Department of Orthopaedic Surgery, The First Affiliated Hospital of Fujian Medical University, Fuzhou, Fujian, China"
   - given-names: Shengcan

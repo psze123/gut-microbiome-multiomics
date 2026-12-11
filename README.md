@@ -1,8 +1,10 @@
-# Community Metabolic Modeling and Multiomics in Degenerative Rotator Cuff Tears
+# Individualized Gut Community Metabolic Modeling and Shoulder Multiomics in Degenerative Rotator Cuff Tears
 
 Analysis code, environment specifications, summary tables, publication figures, and supplemental workbook accompanying:
 
-> **Community metabolic modeling and multiomics identify resident gut competition and subacromial bursal targets in degenerative rotator cuff tears**
+> **Individualized gut community metabolic modeling and shoulder multiomics in degenerative rotator cuff tears**
+
+Archived release: **v1.0.0** ([https://doi.org/10.5281/zenodo.24988315](https://doi.org/10.5281/zenodo.24988315))
 
 ---
 
@@ -24,14 +26,14 @@ This repository provides the reproducible Python 3.12 analytical and visualizati
 | :--- | :--- |
 | `configs/` | Public dataset manifest (`datasets_manifest.json`), SenMayo 125-gene human signature (`M4_SenMayo_human.txt`), and locked Python dependencies (`requirements.lock.txt`). |
 | `src/00_setup/` | Environment initialization, table/figure verification utilities, and unified publication color palette (`msystems_palette.py`). |
-| `src/01_mr_mediation/` | GWAS discovery screening, clumping/harmonization, two-sample MR, *IL10* *cis*-pQTL MR, two-step mediation, colocalization, and `Fig 1` plotting (`plot_phase2.py`). |
-| `src/02_clinical_16s_flux/` | ENA `PRJNA1512149` 16S processing, diversity/PERMANOVA, baseline MICOM modeling, and `Fig 2` plotting (`analyze_report.py`). |
-| `src/03_tendon_degenerative_bulk/` | Paired tendon/bursa PyDESeq2 modeling, external cohort concordance, and `Fig 3` plotting (`plot_and_report.py`). |
-| `src/04_singlecell_epigenome/` | Scanpy HTO demultiplexing, module scoring, snATAC peak/JASPAR motif analysis (`chromatin.py`), and `Fig 4` plotting (`run_m4.py`). |
-| `src/05_therapeutic_lbp_screening/` | Virtual supplementation simulations (`run_m5.py`), oral/BMI/ablation/QP sensitivity analyses (`run_sensitivity_analyses.py`), biosafety/reversal tests, and `Fig 5` plotting (`evidence_report.py`). |
+| `src/01_mr_mediation/` | GWAS discovery screening, clumping/harmonization, two-sample MR, *IL10* *cis*-pQTL MR, two-step mediation, colocalization, and `Fig1_MR_Mediation_Coloc` plotting (manuscript **Figure S1** in `Document S1`; `plot_phase2.py`). |
+| `src/02_clinical_16s_flux/` | ENA `PRJNA1512149` 16S processing, diversity/PERMANOVA, baseline MICOM modeling, and `Fig2_Clinical_16S_MICOM_Flux` plotting (manuscript **Figure 1**; `analyze_report.py`). |
+| `src/03_tendon_degenerative_bulk/` | Tendon and subacromial bursa PyDESeq2 modeling, external cohort concordance, and `Fig3_Degenerative_Specific_Targets` plotting (manuscript **Figure 2**; `plot_and_report.py`). |
+| `src/04_singlecell_epigenome/` | Scanpy HTO demultiplexing, module scoring, snATAC peak/JASPAR motif analysis (`chromatin.py`), and `Fig4_SingleCell_Multiome_Targets` plotting (manuscript **Figure 3**; `run_m4.py`). |
+| `src/05_therapeutic_lbp_screening/` | Virtual supplementation simulations (`run_m5.py`), oral/BMI/ablation/QP sensitivity analyses (`run_sensitivity_analyses.py`), biosafety/reversal tests, and `Fig5_InSilico_LBP_KnockIn` plotting (manuscript **Figure 4**; `evidence_report.py`). |
 | `scripts/` | Pipeline wrappers (`scripts/pipelines/`), native SVG graphical abstract generator (`scripts/manuscript/plot_graphical_abstract.py`, `figure_vector_art.py`), and supplemental Excel exporter (`scripts/export_supplementary_materials.py`). |
 | `results/tables/` | Complete quantitative output tables (`.tsv` / `.parquet`) and lightweight 2D UMAP embedding cache (`M4_umap_embeddings.npz`) across all analytical tiers (`M0`–`M5`). |
-| `results/figures/` | Finalized vector PDFs, editable native SVG (`Graphical_Abstract.svg`), and high-resolution PNGs (`Fig1`–`Fig5` at 300 DPI; `Graphical_Abstract` at 600 DPI). |
+| `results/figures/` | Finalized vector PDFs, editable native SVG (`Graphical_Abstract.svg`), and high-resolution PNGs (`Fig1`–`Fig5` at 300 DPI, corresponding to manuscript **Figure S1** and **Figures 1–4**; `Graphical_Abstract` at 600 DPI). |
 | `results/supplementary/` | Consolidated publication workbook `Supplemental_Tables_S1_S6.xlsx` (26 worksheets: `Readme_Index` plus `S1A`–`S6B`). |
 | `LICENSE` / `CITATION.cff` | MIT open-source license (with CC0 attribution for NIH NIAID BioArt SVG assets) and structured citation metadata for GitHub/Zenodo archiving. |
 
@@ -63,28 +65,28 @@ $env:NUMEXPR_NUM_THREADS = "1"
 
 ## Reproducing Figures and Supplemental Tables
 
-All publication figures (`Fig 1`–`Fig 5` and `Graphical Abstract`) and `Supplemental_Tables_S1_S6.xlsx` can be regenerated directly from the archived summary tables in `results/tables/`:
+All publication figures (`Fig1`–`Fig5`, corresponding to manuscript **Figure S1** and **Figures 1–4**, plus `Graphical Abstract`) and `Supplemental_Tables_S1_S6.xlsx` can be regenerated directly from the archived summary tables in `results/tables/`:
 
 ```powershell
 $py = ".\.venv\Scripts\python.exe"
 
-# Regenerate all main figures (Fig 1–Fig 5) in one batch from archived summary tables
+# Regenerate all figures (Fig1 -> Figure S1; Fig2..Fig5 -> Figures 1..4) in one batch from archived summary tables
 & $py scripts\replot_publication_figures.py
 
 # Or regenerate individual figures:
-# Fig 1: MR, mediation, and Bayesian colocalization
+# Manuscript Figure S1 (Document S1; file Fig1_MR_Mediation_Coloc): MR, mediation, and Bayesian colocalization
 & $py src\01_mr_mediation\plot_phase2.py
 
-# Fig 2: Clinical 16S and baseline MICOM exchange fluxes
+# Manuscript Figure 1 (file Fig2_Clinical_16S_MICOM_Flux): Clinical 16S and baseline MICOM exchange fluxes
 & $py -c "import sys; sys.path.insert(0, 'src/02_clinical_16s_flux'); import analyze_report; analyze_report.figure_from_tables()"
 
-# Fig 3: Paired tendon/bursa transcriptomics and external validation
+# Manuscript Figure 2 (file Fig3_Degenerative_Specific_Targets): Tendon and subacromial bursa transcriptomics and external validation
 & $py -c "import sys; sys.path.insert(0, 'src/03_tendon_degenerative_bulk'); import plot_and_report; plot_and_report.main(figures_only=True)"
 
-# Fig 4: Single-cell & snRNA/ATAC multiome localization (uses archived M4_umap_embeddings.npz fallback when .h5ad caches are absent)
+# Manuscript Figure 3 (file Fig4_SingleCell_Multiome_Targets): Single-cell & snRNA/ATAC multiome localization
 & $py src\04_singlecell_epigenome\run_m4.py figures
 
-# Fig 5: Personalized virtual supplementation, ablations, reversal, and biosafety
+# Manuscript Figure 4 (file Fig5_InSilico_LBP_KnockIn): Personalized virtual supplementation, ablations, reversal, and biosafety
 & $py -c "import sys; sys.path.insert(0, 'src/05_therapeutic_lbp_screening'); import evidence_report; evidence_report.deliver(figures_only=True)"
 
 # Graphical Abstract (editable SVG -> vector PDF + 600 DPI PNG; requires Chrome/Chromium + Arial fonts)
